@@ -56,17 +56,13 @@ body {
 }
 
 .logo {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  background: var(--verde-2);
+  object-fit: cover;
   border: 1.5px solid var(--dourado);
   flex: none;
 }
-
-.logo svg { width: 30px; height: 30px; }
 
 .marca-texto {
   font-weight: 800;
