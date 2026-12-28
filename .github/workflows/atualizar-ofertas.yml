@@ -1,0 +1,91 @@
+name: Atualizar ofertas
+
+# Roda sozinho a cada 2 horas (minuto 17, fora do pico do início da hora)
+# e também manualmente pelo botão "Run workflow" na aba Actions.
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+# Só precisa escrever no repositório para publicar o ofertas.json novo.
+permissions:
+  contents: write
+
+# Nunca duas atualizações ao mesmo tempo.
+concurrency:
+  group: atualizar-ofertas
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Histórico de preços (SQLite) guardado no cache do Actions.
+      # Ele NUNCA é commitado: fica só no cache, fora do site e do código.
+      - name: Restaurar histórico de preços do cache
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: historico-shopee-${{ github.run_id }}
+          restore-keys: |
+            historico-shopee-
+
+      # Se o coletor falhar, este passo falha, o workflow fica vermelho
+      # e as ofertas anteriores continuam no site (nada é apagado).
+      # As credenciais vêm dos secrets do repositório — nunca do código.
+      - name: Buscar ofertas na Shopee
+        env:
+          SHOPEE_AFFILIATE_APP_ID: ${{ secrets.SHOPEE_AFFILIATE_APP_ID }}
+          SHOPEE_AFFILIATE_APP_SECRET: ${{ secrets.SHOPEE_AFFILIATE_APP_SECRET }}
+        run: python3 shopee_automation.py --once
+
+      # Publica SOMENTE o JSON público em docs/ofertas.json.
+      # O arquivo interno (ofertas-interno.json) e o SQLite ficam de fora.
+      # Se a coleta vier vazia, falha sem tocar nas ofertas atuais.
+      # Se as ofertas forem iguais às já publicadas, não gera commit à toa.
+      - name: Publicar ofertas no site (só o arquivo público)
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, shutil, sys
+
+          novo = json.loads(pathlib.Path("output/ofertas.json").read_text(encoding="utf-8"))
+          ofertas = novo.get("offers") or []
+          if not ofertas:
+              sys.exit("Coleta sem ofertas: mantendo as ofertas atuais do site.")
+
+          destino = pathlib.Path("docs/ofertas.json")
+          if destino.exists():
+              try:
+                  atual = json.loads(destino.read_text(encoding="utf-8"))
+              except json.JSONDecodeError:
+                  atual = {}
+              if atual.get("offers") == ofertas and not atual.get("demo"):
+                  print("Ofertas iguais às já publicadas; nada a atualizar.")
+                  sys.exit(0)
+
+          destino.parent.mkdir(parents=True, exist_ok=True)
+          shutil.copyfile("output/ofertas.json", destino)
+          print(f"{len(ofertas)} ofertas publicadas em docs/ofertas.json")
+          PY
+
+      # Commita apenas docs/ofertas.json, e só se ele realmente mudou.
+      - name: Salvar atualização no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ofertas.json
+          if git diff --cached --quiet; then
+            echo "Sem mudanças nas ofertas; nenhum commit necessário."
+            exit 0
+          fi
+          git commit -m "Atualiza ofertas do site"
+          git push
