@@ -1,0 +1,19 @@
+services:
+  shopee-automation:
+    build: .
+    container_name: achou-comprou-automation
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DB_PATH: /app/data/historico.sqlite3
+      PUBLIC_OUTPUT: /app/output/ofertas.json
+      INTERNAL_OUTPUT: /app/output/ofertas-interno.json
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

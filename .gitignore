@@ -1,0 +1,14 @@
+.env
+*.sqlite3
+*.sqlite3-journal
+data/
+output/
+__pycache__/
+*.pyc
+.venv/
+
+# Nunca publicar: arquivo interno e histórico
+output/ofertas-interno.json
+**/ofertas-interno.json
+*.sqlite3-wal
+*.sqlite3-shm

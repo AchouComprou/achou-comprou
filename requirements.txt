@@ -1,0 +1,1 @@
+# Nenhuma dependência externa: somente biblioteca padrão do Python 3.10+.
