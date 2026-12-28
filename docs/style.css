@@ -376,6 +376,11 @@ body {
 
 .rodape p { margin: 0.3rem 0; }
 
+.atualizado-rodape {
+  font-size: 0.78rem;
+  color: #a9c6bd;
+}
+
 /* ---------- Telas maiores ---------- */
 @media (min-width: 760px) {
   .filtros { grid-template-columns: 2fr 1fr 1fr 1fr; }

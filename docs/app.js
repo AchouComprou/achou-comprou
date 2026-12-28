@@ -278,6 +278,17 @@ async function carregar() {
           minute: "2-digit",
         })}`;
         el.atualizado.hidden = false;
+        const rodape = document.getElementById("atualizado-rodape");
+        if (rodape) {
+          rodape.textContent = `Ofertas atualizadas em ${data.toLocaleString("pt-BR", {
+            day: "2-digit",
+            month: "2-digit",
+            year: "numeric",
+            hour: "2-digit",
+            minute: "2-digit",
+          })}.`;
+          rodape.hidden = false;
+        }
       }
     }
 
