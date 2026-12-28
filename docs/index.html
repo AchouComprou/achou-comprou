@@ -15,23 +15,50 @@
     <div class="container topo-interno">
       <a class="marca" href="./" aria-label="Achou e Comprou — início">
         <img class="logo" src="logo.png" alt="" width="44" height="44">
-        <span class="marca-texto">ACHOU <em>&amp;</em> COMPROU</span>
+        <span class="marca-texto">ACHOU <em>&amp;</em> COMPROU<small>Achadinhos de casa e utilidades</small></span>
       </a>
-      <a class="botao-topo" href="#ofertas">Ver ofertas</a>
+      <nav class="topo-nav">
+        <a class="botao-topo" href="#ofertas">Comprar ofertas</a>
+        <a class="link-topo" href="#como-funciona">Como comprar</a>
+        <span class="selo-hoje"><i></i>Ofertas novas hoje</span>
+      </nav>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="container">
-        <p class="hero-selo">Achadinhos de casa e utilidades</p>
-        <h1>As melhores ofertas, sem você precisar procurar.</h1>
-        <p class="hero-texto">
-          Buscamos todos os dias as melhores ofertas e descontos nas principais
-          plataformas digitais para você economizar tempo e dinheiro. Confira os
-          achadinhos selecionados e compre com segurança na loja parceira.
-        </p>
-        <div class="lojas" id="lojas-atalho" aria-label="Filtrar por loja"></div>
+      <div class="container hero-grade">
+        <div class="hero-conteudo">
+          <p class="hero-selo">★ Achadinhos de casa e utilidades</p>
+          <h1>AS MELHORES <span>OFERTAS</span>, SEM VOCÊ PRECISAR <span>PROCURAR.</span></h1>
+          <p class="hero-texto">
+            Buscamos todos os dias as melhores ofertas e descontos nas principais
+            plataformas digitais para você economizar tempo e dinheiro. Confira os
+            achadinhos selecionados e compre com segurança na loja parceira.
+          </p>
+          <div class="lojas" id="lojas-atalho" aria-label="Filtrar por loja"></div>
+          <div class="hero-botoes">
+            <a class="botao-hero" href="#ofertas">Ver ofertas e comprar →</a>
+            <a class="botao-hero vazado" href="#como-funciona">Como comprar</a>
+          </div>
+          <div class="categorias-atalho">
+            <button type="button" data-busca=""><span>⌂</span>Casa</button>
+            <button type="button" data-busca="eletr"><span>⚡</span>Eletrônicos</button>
+            <button type="button" data-busca="beleza"><span>✦</span>Beleza</button>
+            <a href="#ofertas"><span>%</span>Ofertas</a>
+          </div>
+        </div>
+        <div class="hero-logo">
+          <img src="logo.png" alt="Logo Achou e Comprou" width="220" height="220">
+          <strong>ACHOU <em>&amp;</em> COMPROU</strong>
+          <a href="https://www.instagram.com/achadinhosperfeito18/" target="_blank" rel="noopener">@achadinhosperfeito18 no Instagram</a>
+        </div>
+      </div>
+      <div class="container hero-stats">
+        <div><strong id="stat-ofertas">–</strong><span>ofertas na vitrine agora</span></div>
+        <div><strong id="stat-lojas">–</strong><span>lojas parceiras</span></div>
+        <div><strong id="stat-desconto">–</strong><span>maior desconto de hoje</span></div>
+        <div><strong>24h</strong><span>vitrine aberta para você</span></div>
       </div>
     </section>
 
@@ -82,7 +109,7 @@
       </div>
     </section>
 
-    <section class="container secao como-funciona">
+    <section class="container secao como-funciona" id="como-funciona">
       <h2>Como funciona</h2>
       <ol>
         <li><strong>Você escolhe o achadinho</strong> aqui na vitrine, com preço e avaliação.</li>

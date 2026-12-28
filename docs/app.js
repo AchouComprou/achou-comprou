@@ -297,10 +297,28 @@ async function carregar() {
     preencherSelect(el.loja, lojas, "Todas as lojas");
     preencherSelect(el.categoria, categorias, "Todas as categorias");
     montarAtalhosLoja(lojas);
+    const statOfertas = document.getElementById("stat-ofertas");
+    const statLojas = document.getElementById("stat-lojas");
+    const statDesconto = document.getElementById("stat-desconto");
+    if (statOfertas) statOfertas.textContent = estado.ofertas.length;
+    if (statLojas) statLojas.textContent = lojas.length;
+    if (statDesconto) {
+      const maior = estado.ofertas.reduce((m, o) => Math.max(m, desconto(o)), 0);
+      statDesconto.textContent = maior > 0 ? `-${Math.round(maior)}%` : "–";
+    }
   } catch (erro) {
     estado.ofertas = [];
   }
   renderizar();
 }
+
+document.querySelectorAll(".categorias-atalho button").forEach((botao) => {
+  botao.addEventListener("click", () => {
+    el.busca.value = botao.dataset.busca || "";
+    estado.busca = el.busca.value;
+    renderizar();
+    document.getElementById("ofertas").scrollIntoView({ behavior: "smooth" });
+  });
+});
 
 carregar();
