@@ -312,7 +312,7 @@ async function carregar() {
   renderizar();
 }
 
-document.querySelectorAll(".categorias-atalho button").forEach((botao) => {
+document.querySelectorAll(".categorias-atalho button, .categorias-pills button").forEach((botao) => {
   botao.addEventListener("click", () => {
     el.busca.value = botao.dataset.busca || "";
     estado.busca = el.busca.value;

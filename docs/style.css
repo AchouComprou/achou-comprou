@@ -419,3 +419,35 @@ body {
 .hero-stats strong{display:block;color:var(--dourado);font-size:1.35rem}
 .hero-stats span{color:#dcebe6;font-size:.88rem}
 @media(max-width:820px){.hero-grade{grid-template-columns:1fr}.hero-logo{order:-1}.hero-logo img{width:130px}.hero-stats{grid-template-columns:1fr 1fr}.link-topo,.selo-hoje{display:none}.categorias-atalho{gap:1rem}}
+
+/* Ajuste clean: título e logo menores, texto mais largo */
+.hero h1{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:26ch}
+.hero-texto{max-width:72ch}
+.hero-logo img{width:min(160px,50vw)}
+.hero-logo strong{font-size:1.05rem}
+.hero{padding:2.1rem 0 1.7rem}
+@media(max-width:820px){.hero-logo img{width:110px}}
+
+/* Seção ofertas selecionadas + rodapé completo */
+.selecionadas{background:linear-gradient(160deg,var(--verde) 0%,#042e28 80%);color:#fff;margin-top:2.5rem;padding:2.4rem 0}
+.selecionadas-grade{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.selecionadas h2{font-style:italic;font-size:clamp(1.4rem,3vw,2rem);line-height:1.15;margin:0 0 1rem}
+.selecionadas h2 span{color:var(--laranja-2)}
+.selecionadas p{color:#dcebe6;max-width:58ch}
+.categorias-pills{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.1rem}
+.categorias-pills button{border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.06);color:#fff;font:inherit;font-weight:700;padding:.5rem 1rem;border-radius:999px;cursor:pointer}
+.categorias-pills button:hover{border-color:var(--dourado);background:var(--laranja)}
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.passos li{border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1rem 1.2rem;background:rgba(255,255,255,.04)}
+.passos strong{display:block;font-size:1.02rem;margin-bottom:.3rem}
+.passos strong i{color:var(--dourado);font-style:italic;margin-right:.5rem}
+.passos span{color:#dcebe6;font-size:.95rem}
+.rodape{margin-top:0;text-align:left}
+.rodape-grade{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;align-items:start}
+.rodape-marca{display:flex;gap:.8rem;align-items:center}
+.rodape-marca img{border-radius:50%;border:1.5px solid var(--dourado)}
+.rodape-marca strong{font-style:italic}
+.rodape-marca em{color:var(--laranja-2)}
+.insta-link{color:var(--dourado);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.35rem;vertical-align:middle}
+.insta-link:hover{text-decoration:underline}
+@media(max-width:820px){.selecionadas-grade,.rodape-grade{grid-template-columns:1fr}}
