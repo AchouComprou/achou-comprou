@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:59:39.396664+00:00",
+  "generatedAt": "2026-12-29T13:08:28.929653+00:00",
   "store": "Shopee",
   "offers": [
     {
@@ -28,7 +28,7 @@
       "sales": 195,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/1qejZWWFrd"
+      "url": "https://s.shopee.com.br/5AvCrO9MOf"
     },
     {
       "id": "1391426533-23598563635",
@@ -42,7 +42,21 @@
       "sales": 270,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/1gLJNDWtCa"
+      "url": "https://s.shopee.com.br/50bmf59zjc"
+    },
+    {
+      "id": "1531785174-58215800426",
+      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
+      "price": 19.71,
+      "priceMax": 19.71,
+      "store": "Shopee",
+      "shopName": "Ultralar Shop",
+      "rating": 4.9,
+      "sales": 586,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/1D5xy8scN"
     },
     {
       "id": "1245807039-42350375943",
@@ -70,21 +84,21 @@
       "sales": 387,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/qmCNga3tP"
+      "url": "https://s.shopee.com.br/2qXI56IF8B"
     },
     {
-      "id": "1106688191-23693000500",
-      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 24.24,
-      "priceMax": 24.24,
+      "id": "844790476-23494456198",
+      "title": "Prateleira de Parede Industrial com Grade 20x60cm – Organizadora Decorativa para Cozinha e Lavanderia- 102",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfv3eojzuo0006",
+      "price": 90.16,
+      "priceMax": 331.24,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 80,
+      "shopName": "Casas e Parafusos",
+      "rating": 4.8,
+      "sales": 36,
       "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/8fV3i6wheI"
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/1W1uUagbOh"
     },
     {
       "id": "1391426533-23594067135",
@@ -98,7 +112,7 @@
       "sales": 44,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/1W1tAuXWXb"
+      "url": "https://s.shopee.com.br/4qIMSmAd4d"
     },
     {
       "id": "1242226486-23498464792",
@@ -126,21 +140,7 @@
       "sales": 121,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/1LiSybY9sY"
-    },
-    {
-      "id": "1106688191-19299193168",
-      "title": "Kit 5 Botões Manípulo Fogão Cooktop Fischer 5 Bocas Original 7864",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mw93w9jnf7red0",
-      "price": 38.99,
-      "priceMax": 38.99,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 44,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/8poTuPw4JL"
+      "url": "https://s.shopee.com.br/4fywGTBGPa"
     },
     {
       "id": "1473862192-23193721751",
@@ -154,7 +154,21 @@
       "sales": 43,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/4fyuwjLT70"
+      "url": "https://s.shopee.com.br/6fk0e93eLm"
+    },
+    {
+      "id": "329503701-22997495804",
+      "title": "Chapéu Country Texas com Strass Estilo Ana Castela Cores Variadas",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv1t06tn3o2x18",
+      "price": 33.65,
+      "priceMax": 34.99,
+      "store": "Shopee",
+      "shopName": "Chapelaria Vintage",
+      "rating": 4.8,
+      "sales": 294,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/2Lb0kFzzsz"
     },
     {
       "id": "368026611-13661424977",
@@ -168,7 +182,7 @@
       "sales": 41,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/AAJrbpasOy"
+      "url": "https://s.shopee.com.br/8fV51lFJr9"
     },
     {
       "id": "1391426533-23497995657",
@@ -182,7 +196,119 @@
       "sales": 30,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/2Lb0ARULqm"
+      "url": "https://s.shopee.com.br/4LM5rrCX5Y"
+    },
+    {
+      "id": "1083260828-23297982491",
+      "title": "Vestido Duna Plus Size Feminino Manga Morcego Transpassado Decote V",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mt5auo7q328602",
+      "price": 69.9,
+      "priceMax": 69.9,
+      "store": "Shopee",
+      "shopName": "Linda Lenda ",
+      "rating": 4.8,
+      "sales": 272,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/1qek9L1tto"
+    },
+    {
+      "id": "1803526924-58269623023",
+      "title": "Vestido Feminino Longo Saia 3 Maria Manga com Babado Festa Formatura Evangélico Madrinha",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-muv2j2ymolc2b0",
+      "price": 69.99,
+      "priceMax": 78.9,
+      "store": "Shopee",
+      "shopName": "SOLUNA MODAS",
+      "rating": 4.9,
+      "sales": 592,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8poVE9z3vK"
+    },
+    {
+      "id": "400322358-46219244453",
+      "title": "PERSONALIZE SUA FAMÍLIA - Plaquinha Mini Jesus Eu e minha Casa Serviremos ao Senhor MDF Mini Jesus Efeito 3D Guirlanda",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lp-mxadtjtqx7up63",
+      "price": 32.98,
+      "priceMax": 37.98,
+      "store": "Shopee",
+      "shopName": "mundo3dloja",
+      "rating": 4.8,
+      "sales": 555,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/AAJrbr0ODa"
+    },
+    {
+      "id": "400322358-51367659090",
+      "title": "Plaquinha Decorativa MDF Mini Jesus Maria Efeito 3D Ore Confie Decoração Natal Guirlanda Enfeite Porta Natalina Pendurar",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lv-mtxcyzentcle23",
+      "price": 32.98,
+      "priceMax": 37.98,
+      "store": "Shopee",
+      "shopName": "mundo3dloja",
+      "rating": 4.8,
+      "sales": 535,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/6q3PdjD4yk"
+    },
+    {
+      "id": "339159325-9214942719",
+      "title": "CONJUNTO KIT BIQUÍNI 4 PEÇAS COM SHORT E SAIA SAÍDA DE PRAIA, CORTININHA COM BOJO",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mtztzqs9uyo035",
+      "price": 79.9,
+      "priceMax": 79.9,
+      "store": "Shopee",
+      "shopName": "Karammel",
+      "rating": 4.8,
+      "sales": 424,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/6fk0eB7JJj"
+    },
+    {
+      "id": "1496471731-48517938923",
+      "title": "Kit 4 Dispenser Pote Hermético Multiuso Acrílico Porta Mantimento Cozinha Tampa Dosadora Lavanderia Sabão Líquidos",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mu2g2t01id4z53",
+      "price": 29.9,
+      "priceMax": 115.9,
+      "store": "Shopee",
+      "shopName": "Splendid Distribuidora",
+      "rating": 4.9,
+      "sales": 182,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/AAJrjcCsW8"
+    },
+    {
+      "id": "1733293161-58269272301",
+      "title": "Cortina Decorativa Sublimada Natal Papai Noel Rena Boneco de Neve Árvore Presentes Quarto Infantil Janela Natalina",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mtphrjwhqj29ab",
+      "price": 78.93,
+      "priceMax": 98.73,
+      "store": "Shopee",
+      "shopName": "Império Decorr",
+      "rating": 4.8,
+      "sales": 382,
+      "discountRate": 0,
+      "category": "potes hermeticos",
+      "url": "https://s.shopee.com.br/AUwi8EBbqE"
+    },
+    {
+      "id": "1787971022-58217273865",
+      "title": "Camisa Masculina Gola Polo Tricô Vazado Listras Verticais Manga Curta Moda Praia Verão",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lt-msjz1pb5jojp5d",
+      "price": 119.9,
+      "priceMax": 119.9,
+      "store": "Shopee",
+      "shopName": "Ponto Alto Tricot",
+      "rating": 4.9,
+      "sales": 220,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/1LiTYQ3nul"
     },
     {
       "id": "1038022049-21697992463",
@@ -213,18 +339,242 @@
       "url": "https://s.shopee.com.br/5VY1wIv9fS"
     },
     {
-      "id": "1106688191-21299255347",
-      "title": "Puxador (com acabamento) Porta Geladeira Brastemp brm33 brm37 brm43 brg43 brd36 326044092",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-82591-mwzxrpmznaipa9",
-      "price": 48.98,
-      "priceMax": 48.98,
+      "id": "1071478003-22698478386",
+      "title": "Vestido Longo Estampado com Bojo Verão 4 Formas de Usar",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9lkxvnw9sled1",
+      "price": 74.1,
+      "priceMax": 74.1,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.7,
-      "sales": 30,
+      "shopName": "Modas Valentina",
+      "rating": 4.9,
+      "sales": 98,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/1qejZYMiW0"
+      "url": "https://s.shopee.com.br/4LM4fDGWNM"
+    },
+    {
+      "id": "448717403-19996952532",
+      "title": "Kit 3 Blusa Feminina Alcinha Regata Canelada Alça Franzida Básica Verão",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-msemlex0xczr19",
+      "price": 47.99,
+      "priceMax": 47.99,
+      "store": "Shopee",
+      "shopName": "Moranga Moda Atacado",
+      "rating": 4.8,
+      "sales": 104,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/9ph1L0E9CA"
+    },
+    {
+      "id": "824236063-58219283002",
+      "title": "Almofadas Retangular Laço Natal Decoração Super Elegante",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
+      "price": 48.9,
+      "priceMax": 48.9,
+      "store": "Shopee",
+      "shopName": "M U Decor ",
+      "rating": 4.9,
+      "sales": 369,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/qmCxV5hva"
+    },
+    {
+      "id": "838378226-22896168642",
+      "title": "Vestido Jeans Feminino Curto Chemise Sem Manga Confortável",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf17cqtogglhf5",
+      "price": 69.9,
+      "priceMax": 79.9,
+      "store": "Shopee",
+      "shopName": "Look Nobre",
+      "rating": 4.9,
+      "sales": 111,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/7VJ7di48cw"
+    },
+    {
+      "id": "1889143115-22195190192",
+      "title": "Conjunto Infantil Mauricinho Masculino Menino Camisa Social Manga Curta Bermuda Linho",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mth29agewema34",
+      "price": 46.9,
+      "priceMax": 46.9,
+      "store": "Shopee",
+      "shopName": "Suaveste2026",
+      "rating": 4.9,
+      "sales": 1685,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/W9MDqng8F"
+    },
+    {
+      "id": "418244994-45469103878",
+      "title": "Presépio de Natal Sagrada Família com Árvore de Natal e Bandeja Decorativa 3D",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820mg-mx01h0gbswsjc3",
+      "price": 32.0,
+      "priceMax": 128.0,
+      "store": "Shopee",
+      "shopName": "Ana da Natu",
+      "rating": 4.7,
+      "sales": 166,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/9ARLclxnFM"
+    },
+    {
+      "id": "1925457620-58218510336",
+      "title": "Kit 3 Mochila Peças Escolar Feminina com Lancheira Térmica e Estojo Espaçosa para Escola Passeios e Viagens",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mw0i38ppl3whb7",
+      "price": 99.99,
+      "priceMax": 119.99,
+      "store": "Shopee",
+      "shopName": "LAREVIA",
+      "rating": 4.9,
+      "sales": 111,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/AKdHvvCFBD"
+    },
+    {
+      "id": "720527191-42334074087",
+      "title": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
+      "price": 28.9,
+      "priceMax": 99.99,
+      "store": "Shopee",
+      "shopName": "Menor Preço Brasil 2",
+      "rating": 4.9,
+      "sales": 117,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/6q3PUBjuXL"
+    },
+    {
+      "id": "1536531988-52018769986",
+      "title": "Kit Colcha Cobre Leito 3 Pçs Casal Queen Dupla Face Estampada Matelado Linha Super Premium Luxo",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ad-muajtiqk3eh20e",
+      "price": 99.9,
+      "priceMax": 99.9,
+      "store": "Shopee",
+      "shopName": "LOJA DA FABRICA FORTLAR TÊXTIL",
+      "rating": 4.8,
+      "sales": 272,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/7pvy2K2rwy"
+    },
+    {
+      "id": "592708778-58250147016",
+      "title": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
+      "price": 49.9,
+      "priceMax": 49.9,
+      "store": "Shopee",
+      "shopName": "JF Creative Personalizados",
+      "rating": 4.9,
+      "sales": 107,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/2VuQwYzMY0"
+    },
+    {
+      "id": "674521434-56268421836",
+      "title": "Mesa De Parede Dobrável Com Suporte 90x40cm Branca Preta Ou Mel",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mtjyllntn5dte9",
+      "price": 108.48,
+      "priceMax": 116.89,
+      "store": "Shopee",
+      "shopName": "VERDAZZO COMERCIO",
+      "rating": 4.9,
+      "sales": 291,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/7pvwg1g6VZ"
+    },
+    {
+      "id": "1332013608-53368701386",
+      "title": "Colcha Queen Premium Texturizada 2,40m x 2,60m com 2 Fronhas  – Macia, Elegante e Sofisticada",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820md-mttl4dpsan7n5e",
+      "price": 99.99,
+      "priceMax": 99.99,
+      "store": "Shopee",
+      "shopName": "JM Confeccões",
+      "rating": 4.8,
+      "sales": 646,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/7AgG2LBoIm"
+    },
+    {
+      "id": "983645094-28716027955",
+      "title": "Saia infantil de novo estilo de Natal, saia suspensa estrela, vestido fofo de gaze de férias,",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7reom-m1viyb8tg3es8d",
+      "price": 59.99,
+      "priceMax": 65.99,
+      "store": "Shopee",
+      "shopName": "Crianças sortudas.br",
+      "rating": 5.0,
+      "sales": 69,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8fV3wrIaYz"
+    },
+    {
+      "id": "571479067-58263644691",
+      "title": "Mesinha de Canto Decorativa Redonda E Lateral Pés de Ferro",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mq7xjg89epz462",
+      "price": 90.0,
+      "priceMax": 90.0,
+      "store": "Shopee",
+      "shopName": "H.S.DECOR",
+      "rating": 4.9,
+      "sales": 119,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/BWWAH8FHO"
+    },
+    {
+      "id": "1143571062-58267111361",
+      "title": "Kit 3 Peças Peseira Trança + Almofada Nó + Almofada Coração em Pelúcia",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825a9-mseouzfrggsn4c",
+      "price": 169.9,
+      "priceMax": 169.9,
+      "store": "Shopee",
+      "shopName": "Enchendo bem",
+      "rating": 4.9,
+      "sales": 41,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/1W1tkj3AZm"
+    },
+    {
+      "id": "1670963891-23799864261",
+      "title": "Jogo de Copos Long Drink Natal Aruba 465ml Nadir Vidro Decorado Natalino Ceia Festa Presente Kit 6 Unidades",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mu2emxgv2dj7f6",
+      "price": 91.39,
+      "priceMax": 91.39,
+      "store": "Shopee",
+      "shopName": "VIDRAE",
+      "rating": 4.9,
+      "sales": 99,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8VBepY0KbA"
+    },
+    {
+      "id": "1848616823-58268716873",
+      "title": "Decoração de Natal LED Papai Noel 3m para Escadas | Luz Branco Quente | Enfeite Decorativo",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mtevqbu8j1tu72",
+      "price": 99.99,
+      "priceMax": 99.99,
+      "store": "Shopee",
+      "shopName": "Estética Diária",
+      "rating": 4.8,
+      "sales": 55,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/9V4AwOFPs4"
     }
   ]
 }
