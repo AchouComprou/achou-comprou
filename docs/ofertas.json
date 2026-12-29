@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T01:59:31.523456+00:00",
+  "generatedAt": "2026-12-29T04:09:17.969239+00:00",
   "store": "Shopee",
   "offers": [
     {
-      "id": "844790476-21259653255",
-      "title": "Porta Temperos de Parede Organizador de Cozinha com Suporte para Papel-Toalha (13)",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mnram0snjtogaa",
-      "price": 112.98,
-      "priceMax": 156.8,
+      "id": "1106688191-23693000500",
+      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
+      "price": 24.24,
+      "priceMax": 24.24,
       "store": "Shopee",
-      "shopName": "Casas e Parafusos",
-      "rating": 4.8,
-      "sales": 195,
+      "shopName": "Peças a Jato",
+      "rating": 4.9,
+      "sales": 80,
       "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/6AniqTq6W4"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8fV3i6wheI"
     },
     {
       "id": "1391426533-21599607715",
@@ -29,6 +29,20 @@
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/1qejZWWFrd"
+    },
+    {
+      "id": "1473862192-23193721751",
+      "title": "Alfazema 1 Litro Kit 5 Unidades Limpeza Espiritual e Energia Positiva",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mtjwjmjxdzwi7b",
+      "price": 52.87,
+      "priceMax": 235.9,
+      "store": "Shopee",
+      "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
+      "rating": 4.9,
+      "sales": 43,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/4fyuwjLT70"
     },
     {
       "id": "1391426533-23598563635",
@@ -49,28 +63,14 @@
       "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
       "price": 19.71,
-      "priceMax": 35.0,
+      "priceMax": 19.71,
       "store": "Shopee",
       "shopName": "Ultralar Shop",
       "rating": 4.9,
       "sales": 586,
       "discountRate": 0,
-      "category": "organizacao closet",
-      "url": "https://s.shopee.com.br/1D5xy8scN"
-    },
-    {
-      "id": "1245807039-42350375943",
-      "title": "Gancho de Cozinha Forte, Varinha Rotativa para Pendurar, Colher de Viscose, Concha Sem Perfuração EVCM",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rfh5-m9kr6rsjxmhhc7",
-      "price": 49.83,
-      "priceMax": 81.62,
-      "store": "Shopee",
-      "shopName": "Loja de alta qualidade NO16",
-      "rating": 4.8,
-      "sales": 152,
-      "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/6L792mpTB9"
+      "url": "https://s.shopee.com.br/1D5xy8scN"
     },
     {
       "id": "1391426533-23393499194",
@@ -85,20 +85,6 @@
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/qmCNga3tP"
-    },
-    {
-      "id": "1106688191-23693000500",
-      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 27.0,
-      "priceMax": 27.0,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 80,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/8fV3i6wheI"
     },
     {
       "id": "1391426533-23594067135",
@@ -125,7 +111,7 @@
       "rating": 4.8,
       "sales": 86,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/7VJ6Qvl1oC"
     },
     {
@@ -146,8 +132,8 @@
       "id": "1106688191-19299193168",
       "title": "Kit 5 Botões Manípulo Fogão Cooktop Fischer 5 Bocas Original 7864",
       "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mw93w9jnf7red0",
-      "price": 39.0,
-      "priceMax": 39.0,
+      "price": 38.99,
+      "priceMax": 38.99,
       "store": "Shopee",
       "shopName": "Peças a Jato",
       "rating": 4.9,
@@ -155,20 +141,6 @@
       "discountRate": 0,
       "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/8poTuPw4JL"
-    },
-    {
-      "id": "1473862192-23193721751",
-      "title": "Alfazema 1 Litro Kit 5 Unidades Limpeza Espiritual e Energia Positiva",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mtjwjmjxdzwi7b",
-      "price": 69.35,
-      "priceMax": 293.2,
-      "store": "Shopee",
-      "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
-      "rating": 4.9,
-      "sales": 43,
-      "discountRate": 0,
-      "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/4fyuwjLT70"
     },
     {
       "id": "329503701-22997495804",
@@ -181,22 +153,8 @@
       "rating": 4.8,
       "sales": 294,
       "discountRate": 0,
-      "category": "organizacao closet",
-      "url": "https://s.shopee.com.br/2Lb0kFzzsz"
-    },
-    {
-      "id": "368026611-13661424977",
-      "title": "Porta Latão com 4 Compartimentos Ideal para Organizar Bebidas e Armazenamento na Cozinha",
-      "image": "https://cf.shopee.com.br/file/br-11134201-23030-4o6g7r1o6vov08",
-      "price": 32.99,
-      "priceMax": 32.99,
-      "store": "Shopee",
-      "shopName": "Bazar Dona Dirce",
-      "rating": 4.9,
-      "sales": 41,
-      "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/AAJrbpasOy"
+      "url": "https://s.shopee.com.br/2Lb0kFzzsz"
     },
     {
       "id": "1391426533-23497995657",
@@ -213,6 +171,20 @@
       "url": "https://s.shopee.com.br/2Lb0ARULqm"
     },
     {
+      "id": "1106688191-21299255347",
+      "title": "Puxador (com acabamento) Porta Geladeira Brastemp brm33 brm37 brm43 brg43 brd36 326044092",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82591-mwzxrpmznaipa9",
+      "price": 48.98,
+      "priceMax": 48.98,
+      "store": "Shopee",
+      "shopName": "Peças a Jato",
+      "rating": 4.7,
+      "sales": 30,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/1qejZYMiW0"
+    },
+    {
       "id": "1083260828-23297982491",
       "title": "Vestido Duna Plus Size Feminino Manga Morcego Transpassado Decote V",
       "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mt5auo7q328602",
@@ -223,7 +195,7 @@
       "rating": 4.8,
       "sales": 272,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1qek9L1tto"
     },
     {
@@ -237,7 +209,7 @@
       "rating": 4.8,
       "sales": 555,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/AAJrbr0ODa"
     },
     {
@@ -251,7 +223,7 @@
       "rating": 4.8,
       "sales": 535,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/6q3PdjD4yk"
     },
     {
@@ -265,7 +237,7 @@
       "rating": 4.9,
       "sales": 220,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1LiTYQ3nul"
     },
     {
@@ -293,7 +265,7 @@
       "rating": 4.8,
       "sales": 130,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1gLJx22XEn"
     },
     {
@@ -321,22 +293,8 @@
       "rating": 4.8,
       "sales": 310,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/9ARKIw1U8u"
-    },
-    {
-      "id": "1106688191-21299255347",
-      "title": "Puxador (com acabamento) Porta Geladeira Brastemp brm33 brm37 brm43 brg43 brd36 326044092",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-82591-mwzxrpmznaipa9",
-      "price": 52.0,
-      "priceMax": 52.0,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.7,
-      "sales": 30,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/1qejZYMiW0"
     },
     {
       "id": "1822248131-58269172813",
@@ -349,7 +307,7 @@
       "rating": 4.8,
       "sales": 96,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/AUwi0Sz7Xc"
     },
     {
@@ -363,22 +321,8 @@
       "rating": 4.9,
       "sales": 369,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/qmCxV5hva"
-    },
-    {
-      "id": "571479067-58263644691",
-      "title": "Mesinha de Canto Decorativa Redonda E Lateral Pés de Ferro",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mq7xjg89epz462",
-      "price": 90.0,
-      "priceMax": 90.0,
-      "store": "Shopee",
-      "shopName": "H.S.DECOR",
-      "rating": 4.9,
-      "sales": 119,
-      "discountRate": 0,
-      "category": "organizacao closet",
-      "url": "https://s.shopee.com.br/BWWAH8FHO"
     },
     {
       "id": "720527191-42334074087",
@@ -391,7 +335,7 @@
       "rating": 4.9,
       "sales": 117,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/6q3PUBjuXL"
     },
     {
@@ -405,7 +349,7 @@
       "rating": 4.9,
       "sales": 41,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1W1tkj3AZm"
     },
     {
@@ -419,7 +363,7 @@
       "rating": 4.9,
       "sales": 107,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2VuQwYzMY0"
     },
     {
@@ -433,7 +377,7 @@
       "rating": 4.9,
       "sales": 291,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/7pvwg1g6VZ"
     },
     {
@@ -447,8 +391,22 @@
       "rating": 4.8,
       "sales": 646,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/7AgG2LBoIm"
+    },
+    {
+      "id": "571479067-58263644691",
+      "title": "Mesinha de Canto Decorativa Redonda E Lateral Pés de Ferro",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mq7xjg89epz462",
+      "price": 90.0,
+      "priceMax": 90.0,
+      "store": "Shopee",
+      "shopName": "H.S.DECOR",
+      "rating": 4.9,
+      "sales": 119,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/BWWAH8FHO"
     }
   ]
 }
