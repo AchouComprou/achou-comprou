@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-29T22:46:11.008565+00:00",
+  "generatedAt": "2026-12-30T01:11:37.799773+00:00",
   "store": "Shopee",
   "offers": [
+    {
+      "id": "1531785174-58215800426",
+      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
+      "price": 35.0,
+      "priceMax": 35.0,
+      "store": "Shopee",
+      "shopName": "Ultralar Shop",
+      "rating": 4.9,
+      "sales": 578,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/8KsEt30euQ"
+    },
     {
       "id": "844790476-21259653255",
       "title": "Porta Temperos de Parede Organizador de Cozinha com Suporte para Papel-Toalha (13)",
@@ -45,18 +59,18 @@
       "url": "https://s.shopee.com.br/50bmf59zjc"
     },
     {
-      "id": "1531785174-58215800426",
-      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
-      "price": 19.71,
-      "priceMax": 35.0,
+      "id": "416240122-22997030523",
+      "title": "kit 3 Bermudas Masculina short tactel elastano masculino com logo refletivo",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820l4-mt5ycguqd8ud8c",
+      "price": 69.09,
+      "priceMax": 69.1,
       "store": "Shopee",
-      "shopName": "Ultralar Shop",
-      "rating": 4.9,
-      "sales": 578,
+      "shopName": "mundo_on",
+      "rating": 4.8,
+      "sales": 1442,
       "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/8KsEt30euQ"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/9fNd1K2Sko"
     },
     {
       "id": "1391426533-23393499194",
@@ -85,6 +99,20 @@
       "discountRate": 0,
       "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/6L792mpTB9"
+    },
+    {
+      "id": "1106688191-23693000500",
+      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
+      "price": 24.24,
+      "priceMax": 24.24,
+      "store": "Shopee",
+      "shopName": "Peças a Jato",
+      "rating": 4.9,
+      "sales": 81,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8fV3i6wheI"
     },
     {
       "id": "1391426533-23594067135",
@@ -143,18 +171,18 @@
       "url": "https://s.shopee.com.br/6fk0e93eLm"
     },
     {
-      "id": "329503701-22997495804",
-      "title": "Chapéu Country Texas com Strass Estilo Ana Castela Cores Variadas",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv1t06tn3o2x18",
-      "price": 33.65,
-      "priceMax": 34.99,
+      "id": "1106688191-19299193168",
+      "title": "Kit 5 Botões Manípulo Fogão Cooktop Fischer 5 Bocas Original 7864",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mw93w9jnf7red0",
+      "price": 38.99,
+      "priceMax": 38.99,
       "store": "Shopee",
-      "shopName": "Chapelaria Vintage",
-      "rating": 4.8,
-      "sales": 290,
+      "shopName": "Peças a Jato",
+      "rating": 4.9,
+      "sales": 42,
       "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/2Lb0kFzzsz"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8poTuPw4JL"
     },
     {
       "id": "368026611-13661424977",
@@ -171,18 +199,18 @@
       "url": "https://s.shopee.com.br/8fV51lFJr9"
     },
     {
-      "id": "1841803535-58218193493",
-      "title": "bikini feminino assa delta forrado possui bojo calcinha hot peint forrada moda praia e piscina",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mtisiv9h5se890",
-      "price": 36.96,
-      "priceMax": 36.96,
+      "id": "310732296-20207891460",
+      "title": "Kit Cobre Leito Dupla Face Paris Queen 08 Peças Original",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-msyiar87vbpi76",
+      "price": 139.0,
+      "priceMax": 189.9,
       "store": "Shopee",
-      "shopName": "MD-MODAS",
+      "shopName": "Casa Klie",
       "rating": 4.8,
-      "sales": 2563,
+      "sales": 1019,
       "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/2Lb1k1NV5S"
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/7fcY5tFC0F"
     },
     {
       "id": "1083260828-23297982491",
@@ -195,7 +223,7 @@
       "rating": 4.8,
       "sales": 277,
       "discountRate": 0,
-      "category": "potes hermeticos",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/1qek9L1tto"
     },
     {
@@ -213,18 +241,18 @@
       "url": "https://s.shopee.com.br/1W1uUagbOh"
     },
     {
-      "id": "1821431551-58213233379",
-      "title": "Caneca Xícara Personalizada Copo GTA 325ml | | Gamer | Presente para Fãs de Grand Theft Auto",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63",
-      "price": 27.9,
-      "priceMax": 51.99,
+      "id": "1209141432-49018368318",
+      "title": "Vestido Tomara que caia Longo Estampado Com Faixa Atras Alcinha Fina Plus Size e Slim com Elastex",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrxoijc79j50e",
+      "price": 129.0,
+      "priceMax": 149.99,
       "store": "Shopee",
-      "shopName": "fortizcreative",
-      "rating": 4.9,
-      "sales": 273,
+      "shopName": "Outlet dos Indianos e importados",
+      "rating": 4.7,
+      "sales": 219,
       "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/8KsF9DZsLM"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/AAJtcF0Yjp"
     },
     {
       "id": "400322358-51367659090",
@@ -255,20 +283,6 @@
       "url": "https://s.shopee.com.br/8VBf5M01ZT"
     },
     {
-      "id": "1787971022-58217273865",
-      "title": "Camisa Masculina Gola Polo Tricô Vazado Listras Verticais Manga Curta Moda Praia Verão",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lt-msjz1pb5jojp5d",
-      "price": 119.9,
-      "priceMax": 119.9,
-      "store": "Shopee",
-      "shopName": "Ponto Alto Tricot",
-      "rating": 4.9,
-      "sales": 221,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/1LiTYQ3nul"
-    },
-    {
       "id": "1541359592-58217584464",
       "title": "Kit Jogo De Lençol Liso Fronha Estampada 100% Algodão 200 Fios Toque Macio Com Elástico",
       "image": "https://cf.shopee.com.br/file/br-11134207-820le-msq7detd301y18",
@@ -279,8 +293,8 @@
       "rating": 4.8,
       "sales": 1357,
       "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/80FOMBSm07"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/AKdJoXzvOs"
     },
     {
       "id": "1733293161-58269272301",
@@ -293,8 +307,36 @@
       "rating": 4.8,
       "sales": 359,
       "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/AUwi8EBbqE"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/8poW1n5dRh"
+    },
+    {
+      "id": "378515699-58257701286",
+      "title": "LK Conjunto Masculino Camisa Botão e Shorts Mauricinho Crepinho P M G GG",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mm9aa1aqouti83",
+      "price": 76.2,
+      "priceMax": 79.31,
+      "store": "Shopee",
+      "shopName": "Noblee Store",
+      "rating": 4.9,
+      "sales": 811,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/907wE6506k"
+    },
+    {
+      "id": "1291547401-45961753257",
+      "title": "Banquetas Plástica MecPet Preta Lisa Reforçada Resistente Até 140kg Cozinha Balcão Imediato",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-823oy-mp3syk85nw9810",
+      "price": 28.9,
+      "priceMax": 78.9,
+      "store": "Shopee",
+      "shopName": "Mec Pet",
+      "rating": 4.9,
+      "sales": 568,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/3qPpOZqI91"
     },
     {
       "id": "1038022049-21697992463",
@@ -339,6 +381,20 @@
       "url": "https://s.shopee.com.br/5VY1wIv9fS"
     },
     {
+      "id": "1933894408-58272072141",
+      "title": "Churrasqueira Galvanizada Pequena Compacta Portátil Carvão Camping Mini Campeira Móvel",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lz-musfx8jb79qbf9",
+      "price": 55.0,
+      "priceMax": 55.0,
+      "store": "Shopee",
+      "shopName": "Areno Laser",
+      "rating": 4.8,
+      "sales": 291,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/5qAuSHH3Wx"
+    },
+    {
       "id": "1496471731-48517938923",
       "title": "Kit 4 Dispenser Pote Hermético Multiuso Acrílico Porta Mantimento Cozinha Tampa Dosadora Lavanderia Sabão Líquidos",
       "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mu2g2t01id4z53",
@@ -349,36 +405,8 @@
       "rating": 4.8,
       "sales": 189,
       "discountRate": 0,
-      "category": "potes hermeticos",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1gLKwnQ2RG"
-    },
-    {
-      "id": "448717403-19996952532",
-      "title": "Kit 3 Blusa Feminina Alcinha Regata Canelada Alça Franzida Básica Verão",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-msemlex0xczr19",
-      "price": 47.99,
-      "priceMax": 47.99,
-      "store": "Shopee",
-      "shopName": "Moranga Moda Atacado",
-      "rating": 4.8,
-      "sales": 106,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/9ph1L0E9CA"
-    },
-    {
-      "id": "1734087774-58207150525",
-      "title": "kit Mochila Escolar Infantil Dos Rosas 3 Peças Mochila de Rodinha + Lancheira +Estojo Emilly Vick",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mm5botldan0kfc",
-      "price": 85.0,
-      "priceMax": 95.0,
-      "store": "Shopee",
-      "shopName": "JL Mochilas kids",
-      "rating": 4.8,
-      "sales": 171,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/7pvy9vb41e"
     },
     {
       "id": "824236063-58219283002",
@@ -395,20 +423,6 @@
       "url": "https://s.shopee.com.br/2VuSCUw5BJ"
     },
     {
-      "id": "1889143115-22195190192",
-      "title": "Conjunto Infantil Mauricinho Masculino Menino Camisa Social Manga Curta Bermuda Linho",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mth29agewema34",
-      "price": 46.9,
-      "priceMax": 46.9,
-      "store": "Shopee",
-      "shopName": "Suaveste2026",
-      "rating": 4.9,
-      "sales": 1730,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/W9MDqng8F"
-    },
-    {
       "id": "418244994-45469103878",
       "title": "Presépio de Natal Sagrada Família com Árvore de Natal e Bandeja Decorativa 3D",
       "image": "https://cf.shopee.com.br/file/br-11134201-820mg-mx01h0gbswsjc3",
@@ -419,8 +433,8 @@
       "rating": 4.7,
       "sales": 164,
       "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/9ARLclxnFM"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/9V4Cp1365l"
     },
     {
       "id": "1449896970-58268132880",
@@ -433,36 +447,8 @@
       "rating": 4.8,
       "sales": 104,
       "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/6fk0ljXqhj"
-    },
-    {
-      "id": "339159325-9214942719",
-      "title": "CONJUNTO KIT BIQUÍNI 4 PEÇAS COM SHORT E SAIA SAÍDA DE PRAIA, CORTININHA COM BOJO",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mtztzqs9uyo035",
-      "price": 79.9,
-      "priceMax": 79.9,
-      "store": "Shopee",
-      "shopName": "Karammel",
-      "rating": 4.8,
-      "sales": 426,
-      "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/20yBbZxzCE"
-    },
-    {
-      "id": "1925457620-58218510336",
-      "title": "Kit 3 Mochila Peças Escolar Feminina com Lancheira Térmica e Estojo Espaçosa para Escola Passeios e Viagens",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mw0i38ppl3whb7",
-      "price": 99.99,
-      "priceMax": 119.99,
-      "store": "Shopee",
-      "shopName": "LAREVIA",
-      "rating": 4.9,
-      "sales": 112,
-      "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/80FOkbb91K"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/AUwk0qzI3v"
     },
     {
       "id": "720527191-42334074087",
@@ -493,20 +479,6 @@
       "url": "https://s.shopee.com.br/2BHbnsxLrH"
     },
     {
-      "id": "329783687-58203573700",
-      "title": "Garrafa Térmica Infantil 1200ml Meninas Super Poderosas Personalizado Com Nome |Alça| Canudo | inox |",
-      "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mu5xx8tm169v7a",
-      "price": 68.99,
-      "priceMax": 90.0,
-      "store": "Shopee",
-      "shopName": "Blackstore62",
-      "rating": 4.7,
-      "sales": 95,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/4B2eSuH9iN"
-    },
-    {
       "id": "592708778-58250147016",
       "title": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
@@ -517,8 +489,22 @@
       "rating": 4.9,
       "sales": 109,
       "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/115ePk1nE8"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/9ARMQP4Mln"
+    },
+    {
+      "id": "1536531988-52018769986",
+      "title": "Kit Colcha Cobre Leito 3 Pçs Casal Queen Dupla Face Estampada Matelado Linha Super Premium Luxo",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ad-muajtiqk3eh20e",
+      "price": 99.9,
+      "priceMax": 99.9,
+      "store": "Shopee",
+      "shopName": "LOJA DA FABRICA FORTLAR TÊXTIL",
+      "rating": 4.8,
+      "sales": 242,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/20yBLQkqSh"
     },
     {
       "id": "674521434-56268421836",
@@ -563,20 +549,6 @@
       "url": "https://s.shopee.com.br/1qelPGycXF"
     },
     {
-      "id": "939942786-21899088099",
-      "title": "Vestido Longo Moda Feminina com Recorte na Cintura e Fenda Lateral com Cordões Ajustáveis e Fenda Profunda com Recortes,",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnwarg80la9zb4",
-      "price": 79.8,
-      "priceMax": 79.8,
-      "store": "Shopee",
-      "shopName": "Modas Adorei",
-      "rating": 4.9,
-      "sales": 149,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/6q3Qy2XDMk"
-    },
-    {
       "id": "1143571062-58267111361",
       "title": "Kit 3 Peças Peseira Trança + Almofada Nó + Almofada Coração em Pelúcia",
       "image": "https://cf.shopee.com.br/file/sg-11134201-825a9-mseouzfrggsn4c",
@@ -587,22 +559,8 @@
       "rating": 4.9,
       "sales": 40,
       "discountRate": 0,
-      "category": "potes hermeticos",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2BHbXiO8QP"
-    },
-    {
-      "id": "1670963891-23799864261",
-      "title": "Jogo de Copos Long Drink Natal Aruba 465ml Nadir Vidro Decorado Natalino Ceia Festa Presente Kit 6 Unidades",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mu2emxgv2dj7f6",
-      "price": 91.39,
-      "priceMax": 91.39,
-      "store": "Shopee",
-      "shopName": "VIDRAE",
-      "rating": 4.9,
-      "sales": 93,
-      "discountRate": 0,
-      "category": "potes hermeticos",
-      "url": "https://s.shopee.com.br/8VBepY0KbA"
     }
   ]
 }
