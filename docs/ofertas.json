@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-31T13:04:47.952995+00:00",
+  "generatedAt": "2026-12-31T15:00:30.940599+00:00",
   "store": "Shopee",
   "offers": [
+    {
+      "id": "307020971-47856315499",
+      "title": "Kit Decorativo Luxo Difusor de Aromas + Vaso de Gesso com Flor Artificial Decoração Moderna",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820me-mw1qj21v5mgxf8",
+      "price": 39.99,
+      "priceMax": 52.99,
+      "store": "Shopee",
+      "shopName": "R.s.arranjosdecor",
+      "rating": 4.9,
+      "sales": 834,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/5qAwy7PX7c"
+    },
     {
       "id": "844790476-21259653255",
       "title": "Porta Temperos de Parede Organizador de Cozinha com Suporte para Papel-Toalha (13)",
@@ -17,6 +31,34 @@
       "url": "https://s.shopee.com.br/6VQd6OEgUE"
     },
     {
+      "id": "1391426533-23598563635",
+      "title": "Formex 1L Solução Para Locais de Passagem e Frestas da Casa 1 Litro e 1 Spray Borrifador",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mo5l97b29v5t33",
+      "price": 19.36,
+      "priceMax": 19.36,
+      "store": "Shopee",
+      "shopName": "Formex ",
+      "rating": 4.9,
+      "sales": 317,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/gSq9hrCa0"
+    },
+    {
+      "id": "1391426533-21599607715",
+      "title": "Formex Uso Residencial Para Formigas 1 Litro para Controle de Insetos",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rcc3-m6ekz6tqxomz3c",
+      "price": 25.53,
+      "priceMax": 25.53,
+      "store": "Shopee",
+      "shopName": "Formex ",
+      "rating": 4.8,
+      "sales": 190,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/115gYJpvu6"
+    },
+    {
       "id": "1531785174-58215800426",
       "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
@@ -27,8 +69,22 @@
       "rating": 4.9,
       "sales": 600,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/40jIW032UM"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/3Vn2Boyjpt"
+    },
+    {
+      "id": "1391426533-23393499194",
+      "title": "Produto Para Controle De Formigas E Insetos 1 Litro e 1 Spray Borrifador",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mo70qx8xdg5d29",
+      "price": 19.36,
+      "priceMax": 19.36,
+      "store": "Shopee",
+      "shopName": "Formex ",
+      "rating": 4.8,
+      "sales": 373,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/qmGM0qZF3"
     },
     {
       "id": "1245807039-42350375943",
@@ -45,18 +101,18 @@
       "url": "https://s.shopee.com.br/5LEfiFJ7r3"
     },
     {
-      "id": "1106688191-23693000500",
-      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 24.24,
-      "priceMax": 24.24,
+      "id": "1391426533-23594067135",
+      "title": "Formiga doceira Formex sem cheiro 5 Litro e 5 Bicos Spray",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7ravk-majytsjk60r5c4",
+      "price": 28.38,
+      "priceMax": 65.34,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 83,
+      "shopName": "Formex ",
+      "rating": 5.0,
+      "sales": 44,
       "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/50bpJgsNfa"
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/1D9MTtjvw"
     },
     {
       "id": "1242226486-23498464792",
@@ -73,6 +129,34 @@
       "url": "https://s.shopee.com.br/7pw0gq9bmM"
     },
     {
+      "id": "1391426533-20297976281",
+      "title": "Como Diminuir Formigas Na Cozinha Formex 1 Litro e 1 Spray Borrifador",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mo70qx8x7tvlda",
+      "price": 19.36,
+      "priceMax": 19.36,
+      "store": "Shopee",
+      "shopName": "Formex ",
+      "rating": 4.9,
+      "sales": 118,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/1BP6kcpIZ9"
+    },
+    {
+      "id": "1473862192-23193721751",
+      "title": "Alfazema 1 Litro Kit 5 Unidades Limpeza Espiritual e Energia Positiva",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mtjwjmjxdzwi7b",
+      "price": 69.35,
+      "priceMax": 293.2,
+      "store": "Shopee",
+      "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
+      "rating": 4.9,
+      "sales": 45,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/3BAB8IhgVL"
+    },
+    {
       "id": "368026611-13661424977",
       "title": "Porta Latão com 4 Compartimentos Ideal para Organizar Bebidas e Armazenamento na Cozinha",
       "image": "https://cf.shopee.com.br/file/br-11134201-23030-4o6g7r1o6vov08",
@@ -85,20 +169,6 @@
       "discountRate": 0,
       "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/AKdLfR05i7"
-    },
-    {
-      "id": "1106688191-19299193168",
-      "title": "Kit 5 Botões Manípulo Fogão Cooktop Fischer 5 Bocas Original 7864",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mw93w9jnf7red0",
-      "price": 38.99,
-      "priceMax": 38.99,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 40,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/5AvFVzrkKd"
     },
     {
       "id": "844790476-23494456198",
@@ -115,18 +185,32 @@
       "url": "https://s.shopee.com.br/5frW6rHrB9"
     },
     {
-      "id": "370942223-19474904633",
-      "title": "Rosa Aveludada Artificial Vermelho para Decoracao 50CM",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mm7fu4b3eih0b2",
-      "price": 29.99,
-      "priceMax": 65.99,
+      "id": "329783687-23299651296",
+      "title": "Garrafa Térmica 1200ml BTS 2.0 Edição Especia",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mrkmai3usxs51d",
+      "price": 39.99,
+      "priceMax": 99.99,
       "store": "Shopee",
-      "shopName": "TOPSHOPPING",
-      "rating": 4.9,
-      "sales": 117,
+      "shopName": "Blackstore62",
+      "rating": 4.7,
+      "sales": 247,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/9Kkp0bqtgE"
+      "url": "https://s.shopee.com.br/8KsHwiG13N"
+    },
+    {
+      "id": "623265774-22099069911",
+      "title": "Arvore Natal Grande Pinheiro Decoração Natal 180cm 210cm Até 350/450Galhos",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82591-mg4ayy4ub7d4e3",
+      "price": 27.9,
+      "priceMax": 42.9,
+      "store": "Shopee",
+      "shopName": "NT Utilidades.",
+      "rating": 4.8,
+      "sales": 157,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/4fyzZxuITE"
     },
     {
       "id": "1821431551-58213233379",
@@ -139,8 +223,8 @@
       "rating": 4.9,
       "sales": 264,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/3BABfDFzL9"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/5AvGAssOSN"
     },
     {
       "id": "400322358-51367659090",
@@ -153,8 +237,8 @@
       "rating": 4.8,
       "sales": 505,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/4qIPeH9dxN"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/3g6SO7y6Uw"
     },
     {
       "id": "400322358-46219244453",
@@ -167,7 +251,7 @@
       "rating": 4.8,
       "sales": 472,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/4VfZ6v18TR"
     },
     {
@@ -196,7 +280,7 @@
       "sales": 1396,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/AAJw08nizL"
+      "url": "https://s.shopee.com.br/8fV8LKEkNP"
     },
     {
       "id": "1733293161-58269272301",
@@ -209,22 +293,22 @@
       "rating": 4.8,
       "sales": 341,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/2qXLGbHG13"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8VBi91FNiO"
     },
     {
-      "id": "1188078396-22192937943",
-      "title": "Quadro Decorativo Placas Lana Del Rey Quadro Discografia Album em MDF 30x20cm Full HD",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltb078vqc1cwca",
-      "price": 15.99,
-      "priceMax": 18.99,
+      "id": "1077562532-23698916061",
+      "title": "Almofadas Decorativas de Natal Kit 4 Capas Papai Noel Feliz Natal 45x45 cm",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mtnykdq32by95a",
+      "price": 32.36,
+      "priceMax": 70.28,
       "store": "Shopee",
-      "shopName": "Fernandes_Arts",
+      "shopName": "lojaenxovaisparabebe",
       "rating": 4.8,
-      "sales": 56,
+      "sales": 489,
       "discountRate": 0,
-      "category": "decoracao casa",
-      "url": "https://s.shopee.com.br/Lpzl7wXnQ"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/5frWloQASb"
     },
     {
       "id": "1570575853-58265225089",
@@ -237,8 +321,8 @@
       "rating": 4.9,
       "sales": 127,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/3LTbim5ZqA"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/40jImjwpp2"
     },
     {
       "id": "1725814812-57267166910",
@@ -251,8 +335,22 @@
       "rating": 4.7,
       "sales": 287,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/30qlSuGcg6"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/7fcb9UIYP3"
+    },
+    {
+      "id": "370942223-19474904633",
+      "title": "Rosa Aveludada Artificial Vermelho para Decoracao 50CM",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mm7fu4b3eih0b2",
+      "price": 29.99,
+      "priceMax": 65.99,
+      "store": "Shopee",
+      "shopName": "TOPSHOPPING",
+      "rating": 4.9,
+      "sales": 117,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/50bpyZt1nK"
     },
     {
       "id": "824236063-58219283002",
@@ -265,92 +363,36 @@
       "rating": 4.9,
       "sales": 341,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/3Vn1v54wVD"
     },
     {
-      "id": "710952480-15661585729",
-      "title": "Kit 3 Almofadas Cheias Estilo Boho Chic com Laço – Exclusivo Sofa Cama Posta",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-muqg4m5uq32b25",
-      "price": 118.9,
-      "priceMax": 118.9,
+      "id": "410615218-9774150782",
+      "title": "Espelho Decorativo com LED de Mesa Redondo / Quadrado",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi4dgxy1n8jl30",
+      "price": 29.0,
+      "priceMax": 29.0,
       "store": "Shopee",
-      "shopName": "M.U Decor - Decorações e Presentes",
-      "rating": 4.9,
-      "sales": 286,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/9ph5bWozfJ"
-    },
-    {
-      "id": "738470116-40334879744",
-      "title": "Kit Jogo 6 Copos De Vidro Com Design Moderno E Relevos Estilo Diamante E Alta Resistência",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mx928pg3r4shb0",
-      "price": 78.39,
-      "priceMax": 78.39,
-      "store": "Shopee",
-      "shopName": "Oportunidades & Variedades ",
+      "shopName": "Bazar Fortuna",
       "rating": 4.8,
-      "sales": 207,
+      "sales": 160,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/AUwmOkmSJN"
+      "url": "https://s.shopee.com.br/9AROwFCqMS"
     },
     {
-      "id": "418244994-45469103878",
-      "title": "Presépio de Natal Sagrada Família com Árvore de Natal e Bandeja Decorativa 3D",
-      "image": "https://cf.shopee.com.br/file/br-11134201-820mg-mx01h0gbswsjc3",
-      "price": 39.0,
-      "priceMax": 149.9,
+      "id": "275804987-23697969853",
+      "title": "Kit 84/42 Enfeites Decoração Para Arvore De Natal Bolinha Tambor Papai Noel Laços Presente Bengala Pendentes Natalina",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mtx6bvg5kydeba",
+      "price": 34.9,
+      "priceMax": 57.9,
       "store": "Shopee",
-      "shopName": "Ana da Natu",
+      "shopName": "UTILEIRA",
       "rating": 4.7,
-      "sales": 162,
+      "sales": 1204,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/W9QUNOWbO"
-    },
-    {
-      "id": "1619679215-55012380829",
-      "title": "Mangueira De LED Solar Pisca Pisca Impermeável Cordão Luz Para Jardim Quintal Natal 50-300LED",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-824jg-mpl080xhijgsae",
-      "price": 45.0,
-      "priceMax": 127.4,
-      "store": "Shopee",
-      "shopName": "ARIA Acc",
-      "rating": 4.8,
-      "sales": 292,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/9AROoIrX1F"
-    },
-    {
-      "id": "1036213988-19598761533",
-      "title": "Luminária E-led Pendente Triplo Aramado Diamante Rose Gold Bivolt",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ea0y9i85yo2f",
-      "price": 61.9,
-      "priceMax": 61.9,
-      "store": "Shopee",
-      "shopName": "CLC E COM",
-      "rating": 4.8,
-      "sales": 41,
-      "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/4fyzRyAHIK"
-    },
-    {
-      "id": "848231317-58262285728",
-      "title": "floreira vertical com mão francesa kit floreira decoração rústica madeira pinus 3 andares",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mpb04slqhi4m6f",
-      "price": 39.0,
-      "priceMax": 49.0,
-      "store": "Shopee",
-      "shopName": "Italiandecor",
-      "rating": 4.8,
-      "sales": 34,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/8poYPgsnhD"
+      "url": "https://s.shopee.com.br/6q3U9xLj5y"
     },
     {
       "id": "720527191-42334074087",
@@ -363,22 +405,22 @@
       "rating": 4.9,
       "sales": 110,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/70Mu5VrcOf"
     },
     {
-      "id": "592708778-58250147016",
-      "title": "Kit com 10 Taças de Champanhe /  Espumante Acrílico -  Transparente Com Borda Dourada - Obs:  Liso, sem personalização",
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfgg3ffm68061",
-      "price": 49.9,
-      "priceMax": 49.9,
+      "id": "329783687-58203573700",
+      "title": "Garrafa Térmica Infantil 1200ml Meninas Super Poderosas Personalizado Com Nome |Alça| Canudo | inox |",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mu5xx8tm169v7a",
+      "price": 68.99,
+      "priceMax": 90.0,
       "store": "Shopee",
-      "shopName": "JF Creative Personalizados",
-      "rating": 4.9,
-      "sales": 112,
+      "shopName": "Blackstore62",
+      "rating": 4.7,
+      "sales": 95,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/9V4FCuqGLH"
+      "url": "https://s.shopee.com.br/907yjwDThR"
     },
     {
       "id": "674521434-56268421836",
@@ -392,7 +434,7 @@
       "sales": 295,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/AKdMCRn5eK"
+      "url": "https://s.shopee.com.br/70MuMGL5kz"
     },
     {
       "id": "1536531988-52018769986",
@@ -406,7 +448,7 @@
       "sales": 228,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/Lq0I4P9wN"
+      "url": "https://s.shopee.com.br/7KzkksJp51"
     },
     {
       "id": "1332013608-53368701386",
@@ -419,8 +461,22 @@
       "rating": 4.8,
       "sales": 609,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/6q3TtCsFje"
+    },
+    {
+      "id": "1036213988-19598761533",
+      "title": "Luminária E-led Pendente Triplo Aramado Diamante Rose Gold Bivolt",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ea0y9i85yo2f",
+      "price": 61.9,
+      "priceMax": 61.9,
+      "store": "Shopee",
+      "shopName": "CLC E COM",
+      "rating": 4.8,
+      "sales": 41,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/4fyzRyAHIK"
     },
     {
       "id": "571479067-58263644691",
@@ -434,7 +490,21 @@
       "sales": 116,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/BWa5lPnHI"
+      "url": "https://s.shopee.com.br/4qIPmGtf8H"
+    },
+    {
+      "id": "848231317-58262285728",
+      "title": "floreira vertical com mão francesa kit floreira decoração rústica madeira pinus 3 andares",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mpb04slqhi4m6f",
+      "price": 39.0,
+      "priceMax": 49.0,
+      "store": "Shopee",
+      "shopName": "Italiandecor",
+      "rating": 4.8,
+      "sales": 34,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/8poYXdE72Q"
     },
     {
       "id": "1143571062-58267111361",
@@ -447,7 +517,7 @@
       "rating": 4.9,
       "sales": 41,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/2qXL7r7Tr1"
     },
     {
@@ -462,7 +532,7 @@
       "sales": 86,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/gSqggNtGL"
+      "url": "https://s.shopee.com.br/5LEgNCRR8Z"
     }
   ]
 }
