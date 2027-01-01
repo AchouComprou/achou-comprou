@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:57:40.189983+00:00",
+  "generatedAt": "2027-01-01T20:50:54.600244+00:00",
   "store": "Shopee",
   "offers": [
     {
@@ -11,9 +11,9 @@
       "store": "Shopee",
       "shopName": "Ultralar Shop",
       "rating": 4.9,
-      "sales": 639,
+      "sales": 656,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/1LiYvsgibs"
     },
     {
@@ -25,7 +25,7 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.9,
-      "sales": 334,
+      "sales": 343,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/3qPtWhYeqg"
@@ -39,7 +39,7 @@
       "store": "Shopee",
       "shopName": "Casas e Parafusos",
       "rating": 4.8,
-      "sales": 197,
+      "sales": 188,
       "discountRate": 0,
       "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/6L7EVFvDh1"
@@ -53,7 +53,7 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.8,
-      "sales": 189,
+      "sales": 187,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/2qXMKrcSsW"
@@ -67,9 +67,9 @@
       "store": "Shopee",
       "shopName": "IMPERIO DAS COLCHAS",
       "rating": 4.8,
-      "sales": 1272,
+      "sales": 1267,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/2gDw8WduLp"
     },
     {
@@ -81,7 +81,7 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.8,
-      "sales": 362,
+      "sales": 351,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/3g6TKOZIBf"
@@ -95,9 +95,9 @@
       "store": "Shopee",
       "shopName": "Select Life",
       "rating": 5.0,
-      "sales": 163,
+      "sales": 165,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/2BHfXbfoMe"
     },
     {
@@ -109,24 +109,10 @@
       "store": "Shopee",
       "shopName": "Loja de alta qualidade NO16",
       "rating": 4.8,
-      "sales": 131,
+      "sales": 123,
       "discountRate": 0,
       "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/7AgLUms30E"
-    },
-    {
-      "id": "1106688191-23693000500",
-      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 27.0,
-      "priceMax": 27.0,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 86,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/AAJx4M5sl8"
     },
     {
       "id": "1391426533-23594067135",
@@ -151,9 +137,9 @@
       "store": "Shopee",
       "shopName": "mundo_on",
       "rating": 4.8,
-      "sales": 1482,
+      "sales": 1473,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/BWbXjl9yX"
     },
     {
@@ -179,7 +165,7 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.9,
-      "sales": 122,
+      "sales": 123,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/2gDw8Yd6DV"
@@ -193,9 +179,9 @@
       "store": "Shopee",
       "shopName": "Casa Klie",
       "rating": 4.8,
-      "sales": 985,
+      "sales": 955,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/2Lb67icua2"
     },
     {
@@ -207,7 +193,7 @@
       "store": "Shopee",
       "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
       "rating": 4.9,
-      "sales": 45,
+      "sales": 44,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/7VJBtRKhPF"
@@ -227,20 +213,6 @@
       "url": "https://s.shopee.com.br/8AYsgcoEyW"
     },
     {
-      "id": "1106688191-19299193168",
-      "title": "Kit 5 Botões Manípulo Fogão Cooktop Fischer 5 Bocas Original 7864",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mw93w9jnf7red0",
-      "price": 38.99,
-      "priceMax": 38.99,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 42,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/A00Ws36W67"
-    },
-    {
       "id": "400322358-51367659090",
       "title": "Plaquinha Decorativa MDF Mini Jesus Maria Efeito 3D Ore Confie Decoração Natal Guirlanda Enfeite Porta Natalina Pendurar",
       "image": "https://cf.shopee.com.br/file/br-11134201-820lv-mtxcyzentcle23",
@@ -249,10 +221,24 @@
       "store": "Shopee",
       "shopName": "mundo3dloja",
       "rating": 4.8,
-      "sales": 486,
+      "sales": 469,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9V4GetBd2C"
+    },
+    {
+      "id": "902298974-19597455368",
+      "title": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
+      "price": 41.9,
+      "priceMax": 41.9,
+      "store": "Shopee",
+      "shopName": "Fábrica De Led",
+      "rating": 4.8,
+      "sales": 1099,
+      "discountRate": 0,
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/A00Xeb0UIM"
     },
     {
       "id": "1821431551-58213233379",
@@ -263,9 +249,9 @@
       "store": "Shopee",
       "shopName": "fortizcreative",
       "rating": 4.9,
-      "sales": 243,
+      "sales": 229,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/1BP98MY7Dm"
     },
     {
@@ -277,24 +263,10 @@
       "store": "Shopee",
       "shopName": "mundo3dloja",
       "rating": 4.8,
-      "sales": 436,
+      "sales": 407,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/1BP8jZhLwh"
-    },
-    {
-      "id": "902298974-19597455368",
-      "title": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
-      "price": 41.9,
-      "priceMax": 41.9,
-      "store": "Shopee",
-      "shopName": "Fábrica De Led",
-      "rating": 4.8,
-      "sales": 1139,
-      "discountRate": 0,
-      "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/A00Xeb0UIM"
     },
     {
       "id": "844790476-23494456198",
@@ -305,7 +277,7 @@
       "store": "Shopee",
       "shopName": "Casas e Parafusos",
       "rating": 4.8,
-      "sales": 43,
+      "sales": 40,
       "discountRate": 0,
       "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/7VJBtOqmKK"
@@ -319,9 +291,9 @@
       "store": "Shopee",
       "shopName": "COFERMINAS FERRAMENTAS E PARAFUSOS",
       "rating": 4.8,
-      "sales": 388,
+      "sales": 351,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/2VuWioT2WA"
     },
     {
@@ -333,9 +305,9 @@
       "store": "Shopee",
       "shopName": "Mec Pet",
       "rating": 4.9,
-      "sales": 556,
+      "sales": 529,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/3qPtWfZSz8"
     },
     {
@@ -347,7 +319,7 @@
       "store": "Shopee",
       "shopName": "DISTRIBUIDORA_UD",
       "rating": 4.9,
-      "sales": 92,
+      "sales": 86,
       "discountRate": 0,
       "category": "utilidades domesticas",
       "url": "https://s.shopee.com.br/Lq1MFDG0j"
@@ -361,9 +333,9 @@
       "store": "Shopee",
       "shopName": "VC Merece Comprar",
       "rating": 4.8,
-      "sales": 324,
+      "sales": 326,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/4B2jvHYCJE"
     },
     {
@@ -375,24 +347,10 @@
       "store": "Shopee",
       "shopName": "Casa Klie",
       "rating": 4.8,
-      "sales": 378,
+      "sales": 371,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/20yG7tUwX3"
-    },
-    {
-      "id": "1908221186-58266784579",
-      "title": "Kit Colcha Cama Cobre Leito Casal Queen C/Babado 3 Peças Estampada 400 fios Luxo",
-      "image": "https://cf.shopee.com.br/file/br-11134201-820la-mw6z9mbnxji99c",
-      "price": 54.9,
-      "priceMax": 59.0,
-      "store": "Shopee",
-      "shopName": "moderna textil",
-      "rating": 4.7,
-      "sales": 343,
-      "discountRate": 0,
-      "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/115iw3YkYl"
     },
     {
       "id": "1188078396-22192937943",
@@ -403,24 +361,24 @@
       "store": "Shopee",
       "shopName": "Fernandes_Arts",
       "rating": 4.8,
-      "sales": 60,
+      "sales": 63,
       "discountRate": 0,
       "category": "decoracao casa",
       "url": "https://s.shopee.com.br/3LTcvo9M7s"
     },
     {
-      "id": "1106688191-21299255347",
-      "title": "Puxador (com acabamento) Porta Geladeira Brastemp brm33 brm37 brm43 brg43 brd36 326044092",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-82591-mwzxrpmznaipa9",
-      "price": 48.98,
-      "priceMax": 48.98,
+      "id": "1908221186-58266784579",
+      "title": "Kit Colcha Cama Cobre Leito Casal Queen C/Babado 3 Peças Estampada 400 fios Luxo",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820la-mw6z9mbnxji99c",
+      "price": 54.9,
+      "priceMax": 59.0,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
+      "shopName": "moderna textil",
       "rating": 4.7,
-      "sales": 31,
+      "sales": 345,
       "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/9ph6fk79R6"
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/115iw3YkYl"
     },
     {
       "id": "984259416-58201073644",
@@ -431,9 +389,9 @@
       "store": "Shopee",
       "shopName": "Sol s1",
       "rating": 4.9,
-      "sales": 617,
+      "sales": 620,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/AAJxqtzqxP"
     },
     {
@@ -445,9 +403,9 @@
       "store": "Shopee",
       "shopName": "Bazar Fortuna",
       "rating": 4.8,
-      "sales": 159,
+      "sales": 156,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/9V4H3g2OJL"
     },
     {
@@ -459,9 +417,9 @@
       "store": "Shopee",
       "shopName": "Oportunidades & Variedades ",
       "rating": 4.8,
-      "sales": 201,
+      "sales": 199,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/9KkqrN31eI"
     },
     {
@@ -473,9 +431,9 @@
       "store": "Shopee",
       "shopName": "LAREVIA",
       "rating": 4.9,
-      "sales": 114,
+      "sales": 111,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/W9SL8aeZi"
     },
     {
@@ -487,9 +445,9 @@
       "store": "Shopee",
       "shopName": "Menor Preço Brasil 2",
       "rating": 4.9,
-      "sales": 112,
+      "sales": 108,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/1LiYY4iz3R"
     },
     {
@@ -503,7 +461,7 @@
       "rating": 4.7,
       "sales": 88,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/3Vn383ajf2"
     },
     {
@@ -515,9 +473,9 @@
       "store": "Shopee",
       "shopName": "VERDAZZO COMERCIO",
       "rating": 4.9,
-      "sales": 290,
+      "sales": 279,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9ph73VAMMI"
     },
     {
@@ -529,9 +487,9 @@
       "store": "Shopee",
       "shopName": "JM Confeccões",
       "rating": 4.8,
-      "sales": 574,
+      "sales": 555,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/AKdNeQ8SLL"
     },
     {
@@ -543,9 +501,9 @@
       "store": "Shopee",
       "shopName": "JD TEXTIL",
       "rating": 4.8,
-      "sales": 1351,
+      "sales": 1370,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/2VuVwDeXgk"
     },
     {
@@ -557,9 +515,9 @@
       "store": "Shopee",
       "shopName": "Dom Soluções",
       "rating": 4.7,
-      "sales": 34,
+      "sales": 33,
       "discountRate": 0,
-      "category": "limpeza casa",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/1W1zWyWqY0"
     }
   ]
