@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:55:45.949130+00:00",
+  "generatedAt": "2027-01-01T18:57:40.189983+00:00",
   "store": "Shopee",
   "offers": [
     {
@@ -13,7 +13,7 @@
       "rating": 4.9,
       "sales": 639,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1LiYvsgibs"
     },
     {
@@ -69,7 +69,7 @@
       "rating": 4.8,
       "sales": 1272,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2gDw8WduLp"
     },
     {
@@ -97,7 +97,7 @@
       "rating": 5.0,
       "sales": 163,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2BHfXbfoMe"
     },
     {
@@ -118,8 +118,8 @@
       "id": "1106688191-23693000500",
       "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
       "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 24.24,
-      "priceMax": 24.24,
+      "price": 27.0,
+      "priceMax": 27.0,
       "store": "Shopee",
       "shopName": "Peças a Jato",
       "rating": 4.9,
@@ -127,34 +127,6 @@
       "discountRate": 0,
       "category": "utensilios cozinha",
       "url": "https://s.shopee.com.br/AAJx4M5sl8"
-    },
-    {
-      "id": "902298974-19597455368",
-      "title": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
-      "price": 41.9,
-      "priceMax": 41.9,
-      "store": "Shopee",
-      "shopName": "Fábrica De Led",
-      "rating": 4.8,
-      "sales": 1139,
-      "discountRate": 0,
-      "category": "decoracao casa",
-      "url": "https://s.shopee.com.br/A00Xeb0UIM"
-    },
-    {
-      "id": "696935095-23794544037",
-      "title": "Churrasqueira Compacta Portátil A Carvão Com Grelha Galvanizada Desmontável Fácil Transporte Camping",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820li-msabubf480ef7a",
-      "price": 69.9,
-      "priceMax": 69.9,
-      "store": "Shopee",
-      "shopName": "COFERMINAS FERRAMENTAS E PARAFUSOS",
-      "rating": 4.8,
-      "sales": 388,
-      "discountRate": 0,
-      "category": "decoracao casa",
-      "url": "https://s.shopee.com.br/2VuWioT2WA"
     },
     {
       "id": "1391426533-23594067135",
@@ -181,7 +153,7 @@
       "rating": 4.8,
       "sales": 1482,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/BWbXjl9yX"
     },
     {
@@ -223,7 +195,7 @@
       "rating": 4.8,
       "sales": 985,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2Lb67icua2"
     },
     {
@@ -269,20 +241,6 @@
       "url": "https://s.shopee.com.br/A00Ws36W67"
     },
     {
-      "id": "833349891-42328740662",
-      "title": "50 ~100 Und Marmita 750ml  Isopor Redonda com Tampa  Embalagem Marmitex Delivery Restaurante",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mvdhdzr1c5j4b2",
-      "price": 37.5,
-      "priceMax": 63.79,
-      "store": "Shopee",
-      "shopName": "GUGA EMBALAGENS LTDA",
-      "rating": 4.9,
-      "sales": 86,
-      "discountRate": 0,
-      "category": "decoracao casa",
-      "url": "https://s.shopee.com.br/1DBkDcYab"
-    },
-    {
       "id": "400322358-51367659090",
       "title": "Plaquinha Decorativa MDF Mini Jesus Maria Efeito 3D Ore Confie Decoração Natal Guirlanda Enfeite Porta Natalina Pendurar",
       "image": "https://cf.shopee.com.br/file/br-11134201-820lv-mtxcyzentcle23",
@@ -293,7 +251,7 @@
       "rating": 4.8,
       "sales": 486,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/9V4GetBd2C"
     },
     {
@@ -307,7 +265,7 @@
       "rating": 4.9,
       "sales": 243,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/1BP98MY7Dm"
     },
     {
@@ -321,8 +279,22 @@
       "rating": 4.8,
       "sales": 436,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1BP8jZhLwh"
+    },
+    {
+      "id": "902298974-19597455368",
+      "title": "Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
+      "price": 41.9,
+      "priceMax": 41.9,
+      "store": "Shopee",
+      "shopName": "Fábrica De Led",
+      "rating": 4.8,
+      "sales": 1139,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/A00Xeb0UIM"
     },
     {
       "id": "844790476-23494456198",
@@ -339,6 +311,20 @@
       "url": "https://s.shopee.com.br/7VJBtOqmKK"
     },
     {
+      "id": "696935095-23794544037",
+      "title": "Churrasqueira Compacta Portátil A Carvão Com Grelha Galvanizada Desmontável Fácil Transporte Camping",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820li-msabubf480ef7a",
+      "price": 69.9,
+      "priceMax": 69.9,
+      "store": "Shopee",
+      "shopName": "COFERMINAS FERRAMENTAS E PARAFUSOS",
+      "rating": 4.8,
+      "sales": 388,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/2VuWioT2WA"
+    },
+    {
       "id": "1291547401-45961753257",
       "title": "Banquetas Plástica MecPet Preta Lisa Reforçada Resistente Até 140kg Cozinha Balcão Imediato",
       "image": "https://cf.shopee.com.br/file/sg-11134201-823oy-mp3syk85nw9810",
@@ -349,7 +335,7 @@
       "rating": 4.9,
       "sales": 556,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/3qPtWfZSz8"
     },
     {
@@ -377,7 +363,7 @@
       "rating": 4.8,
       "sales": 324,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/4B2jvHYCJE"
     },
     {
@@ -391,7 +377,7 @@
       "rating": 4.8,
       "sales": 378,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/20yG7tUwX3"
     },
     {
@@ -405,8 +391,22 @@
       "rating": 4.7,
       "sales": 343,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/115iw3YkYl"
+    },
+    {
+      "id": "1188078396-22192937943",
+      "title": "Quadro Decorativo Placas Lana Del Rey Quadro Discografia Album em MDF 30x20cm Full HD",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltb078vqc1cwca",
+      "price": 15.99,
+      "priceMax": 18.99,
+      "store": "Shopee",
+      "shopName": "Fernandes_Arts",
+      "rating": 4.8,
+      "sales": 60,
+      "discountRate": 0,
+      "category": "decoracao casa",
+      "url": "https://s.shopee.com.br/3LTcvo9M7s"
     },
     {
       "id": "1106688191-21299255347",
@@ -433,7 +433,7 @@
       "rating": 4.9,
       "sales": 617,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/AAJxqtzqxP"
     },
     {
@@ -447,7 +447,7 @@
       "rating": 4.8,
       "sales": 159,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/9V4H3g2OJL"
     },
     {
@@ -461,7 +461,7 @@
       "rating": 4.8,
       "sales": 201,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/9KkqrN31eI"
     },
     {
@@ -475,7 +475,7 @@
       "rating": 4.9,
       "sales": 114,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/W9SL8aeZi"
     },
     {
@@ -489,7 +489,7 @@
       "rating": 4.9,
       "sales": 112,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/1LiYY4iz3R"
     },
     {
@@ -503,7 +503,7 @@
       "rating": 4.7,
       "sales": 88,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/3Vn383ajf2"
     },
     {
@@ -517,7 +517,7 @@
       "rating": 4.9,
       "sales": 290,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/9ph73VAMMI"
     },
     {
@@ -531,7 +531,7 @@
       "rating": 4.8,
       "sales": 574,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/AKdNeQ8SLL"
     },
     {
@@ -545,7 +545,7 @@
       "rating": 4.8,
       "sales": 1351,
       "discountRate": 0,
-      "category": "organizacao closet",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2VuVwDeXgk"
     },
     {
@@ -559,7 +559,7 @@
       "rating": 4.7,
       "sales": 34,
       "discountRate": 0,
-      "category": "decoracao casa",
+      "category": "limpeza casa",
       "url": "https://s.shopee.com.br/1W1zWyWqY0"
     }
   ]
