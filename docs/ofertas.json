@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:55:57.079460+00:00",
+  "generatedAt": "2027-01-01T13:03:23.304786+00:00",
   "store": "Shopee",
   "offers": [
     {
@@ -45,6 +45,20 @@
       "url": "https://s.shopee.com.br/2qXMKrcSsW"
     },
     {
+      "id": "445719097-49168648378",
+      "title": "Kit Xicaras / Canecas Porcelana Branco 120ml C/ Pires De Madeira Redondo Gratidão Spot",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mtqpv2xw2mtc3f",
+      "price": 40.84,
+      "priceMax": 122.52,
+      "store": "Shopee",
+      "shopName": "Neo Porcelanas",
+      "rating": 4.8,
+      "sales": 3703,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/1LiZ4cd1RB"
+    },
+    {
       "id": "443253356-10170714204",
       "title": "Kit Colcha Cobre Leito Bouti Casal Dupla Face com Viés",
       "image": "https://cf.shopee.com.br/file/br-11134201-820m1-mt80in0rwf7q1e",
@@ -55,7 +69,7 @@
       "rating": 4.8,
       "sales": 1272,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2gDw8WduLp"
     },
     {
@@ -83,7 +97,7 @@
       "rating": 5.0,
       "sales": 163,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/2BHfXbfoMe"
     },
     {
@@ -157,20 +171,6 @@
       "url": "https://s.shopee.com.br/2gDw8Yd6DV"
     },
     {
-      "id": "1925457620-58268511234",
-      "title": "Kit 3 Mochila Escolar Feminina  Peças com Bolsa Térmica e Estojo, Grande Capacidade para Escola, Estudos e Passeios",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mvv53oqfgdmqda",
-      "price": 119.99,
-      "priceMax": 219.99,
-      "store": "Shopee",
-      "shopName": "LAREVIA",
-      "rating": 4.9,
-      "sales": 765,
-      "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/2BHfvPdXuz"
-    },
-    {
       "id": "310732296-20207891460",
       "title": "Kit Cobre Leito Dupla Face Paris Queen 08 Peças Original",
       "image": "https://cf.shopee.com.br/file/br-11134207-820lv-msyiar87vbpi76",
@@ -223,7 +223,7 @@
       "rating": 4.9,
       "sales": 52,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/8fV9fNEOfO"
     },
     {
@@ -265,22 +265,8 @@
       "rating": 4.9,
       "sales": 556,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/3qPtWfZSz8"
-    },
-    {
-      "id": "1038022049-21697992463",
-      "title": "Kits Espátula mais Colher de Silicone Antiaderente Utilidade Domestica",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l9-moszbbb2o9hfdb",
-      "price": 29.97,
-      "priceMax": 53.98,
-      "store": "Shopee",
-      "shopName": "DISTRIBUIDORA_UD",
-      "rating": 4.9,
-      "sales": 92,
-      "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/Lq1MFDG0j"
     },
     {
       "id": "332156311-23993629607",
@@ -293,8 +279,22 @@
       "rating": 4.8,
       "sales": 324,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/4B2jvHYCJE"
+    },
+    {
+      "id": "1908221186-58266784579",
+      "title": "Kit Colcha Cama Cobre Leito Casal Queen C/Babado 3 Peças Estampada 400 fios Luxo",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820la-mw6z9mbnxji99c",
+      "price": 54.9,
+      "priceMax": 59.0,
+      "store": "Shopee",
+      "shopName": "moderna textil",
+      "rating": 4.7,
+      "sales": 343,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/8VBjbnBjtV"
     },
     {
       "id": "1188078396-22192937943",
@@ -335,22 +335,8 @@
       "rating": 4.9,
       "sales": 617,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/2qXMKpdH0q"
-    },
-    {
-      "id": "824236063-58219283002",
-      "title": "Almofadas Retangular Laço Natal Decoração Super Elegante",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
-      "price": 48.9,
-      "priceMax": 48.9,
-      "store": "Shopee",
-      "shopName": "M U Decor ",
-      "rating": 4.9,
-      "sales": 338,
-      "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/Lq1k2kWda"
+      "url": "https://s.shopee.com.br/2qXMKpdH0q"
     },
     {
       "id": "410615218-9774150782",
@@ -363,22 +349,22 @@
       "rating": 4.8,
       "sales": 159,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/9ARQGICUeT"
     },
     {
-      "id": "1925457620-58218510336",
-      "title": "Kit 3 Mochila Peças Escolar Feminina com Lancheira Térmica e Estojo Espaçosa para Escola Passeios e Viagens",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mw0i38ppl3whb7",
-      "price": 99.99,
-      "priceMax": 119.99,
+      "id": "738470116-40334879744",
+      "title": "Kit Jogo 6 Copos De Vidro Com Design Moderno E Relevos Estilo Diamante E Alta Resistência",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mx928pg3r4shb0",
+      "price": 78.39,
+      "priceMax": 78.39,
       "store": "Shopee",
-      "shopName": "LAREVIA",
-      "rating": 4.9,
-      "sales": 114,
+      "shopName": "Oportunidades & Variedades ",
+      "rating": 4.8,
+      "sales": 201,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/gSs8ejFxY"
+      "url": "https://s.shopee.com.br/9ARQP19CXZ"
     },
     {
       "id": "720527191-42334074087",
@@ -405,8 +391,22 @@
       "rating": 4.7,
       "sales": 88,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/3Vn383ajf2"
+    },
+    {
+      "id": "846940615-22899704249",
+      "title": "Conjunto Kimono Femenino Liso Duna Kimono + Short Con Bolsos Verão Elegante P/M/G/GG",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mtcvspyqsjk126",
+      "price": 53.79,
+      "priceMax": 79.09,
+      "store": "Shopee",
+      "shopName": "modas TK2",
+      "rating": 4.9,
+      "sales": 1532,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/8fV9o6B6YU"
     },
     {
       "id": "674521434-56268421836",
@@ -447,22 +447,8 @@
       "rating": 4.8,
       "sales": 1351,
       "discountRate": 0,
-      "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/2VuVwDeXgk"
-    },
-    {
-      "id": "1925457620-58270114685",
-      "title": "Kit Mochila Escolar Infantil Feminina 3 Peçascom Lancheira Estojo Pompom para Escola Passeios e Viagens",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mvv6cct6fb4329",
-      "price": 164.99,
-      "priceMax": 219.99,
-      "store": "Shopee",
-      "shopName": "LAREVIA",
-      "rating": 4.9,
-      "sales": 125,
-      "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/20yFj6eBFw"
+      "url": "https://s.shopee.com.br/2VuVwDeXgk"
     },
     {
       "id": "1927836759-58268067027",
@@ -475,7 +461,7 @@
       "rating": 4.7,
       "sales": 34,
       "discountRate": 0,
-      "category": "utilidades domesticas",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/80FSs9Gw1C"
     }
   ]
