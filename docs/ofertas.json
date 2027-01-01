@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2027-01-01T01:18:33.319677+00:00",
+  "generatedAt": "2027-01-01T05:08:59.876632+00:00",
   "store": "Shopee",
   "offers": [
+    {
+      "id": "1531785174-58215800426",
+      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
+      "price": 19.71,
+      "priceMax": 19.71,
+      "store": "Shopee",
+      "shopName": "Ultralar Shop",
+      "rating": 4.9,
+      "sales": 639,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/gSrkqlWPF"
+    },
     {
       "id": "1391426533-23598563635",
       "title": "Formex 1L Solução Para Locais de Passagem e Frestas da Casa 1 Litro e 1 Spray Borrifador",
@@ -14,7 +28,7 @@
       "sales": 334,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/gSq9hrCa0"
+      "url": "https://s.shopee.com.br/3qPtWhYeqg"
     },
     {
       "id": "844790476-21259653255",
@@ -28,7 +42,21 @@
       "sales": 197,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/6VQd6OEgUE"
+      "url": "https://s.shopee.com.br/6L7EVFvDh1"
+    },
+    {
+      "id": "1473862192-23193721751",
+      "title": "Alfazema 1 Litro Kit 5 Unidades Limpeza Espiritual e Energia Positiva",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mtjwjmjxdzwi7b",
+      "price": 52.87,
+      "priceMax": 235.9,
+      "store": "Shopee",
+      "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
+      "rating": 4.9,
+      "sales": 45,
+      "discountRate": 0,
+      "category": "limpeza casa",
+      "url": "https://s.shopee.com.br/7VJBtRKhPF"
     },
     {
       "id": "1391426533-21599607715",
@@ -42,7 +70,21 @@
       "sales": 189,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/115gYJpvu6"
+      "url": "https://s.shopee.com.br/2qXMKrcSsW"
+    },
+    {
+      "id": "443253356-10170714204",
+      "title": "Kit Colcha Cobre Leito Bouti Casal Dupla Face com Viés",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820m1-mt80in0rwf7q1e",
+      "price": 71.9,
+      "priceMax": 71.9,
+      "store": "Shopee",
+      "shopName": "IMPERIO DAS COLCHAS",
+      "rating": 4.8,
+      "sales": 1272,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/2gDw8WduLp"
     },
     {
       "id": "1391426533-23393499194",
@@ -56,7 +98,21 @@
       "sales": 362,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/qmGM0qZF3"
+      "url": "https://s.shopee.com.br/3g6TKOZIBf"
+    },
+    {
+      "id": "578920731-46560301686",
+      "title": "Comedouro e Bebedouro Automático para Gatos e Cães Premium 1L Jelplast",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd",
+      "price": 64.9,
+      "priceMax": 64.9,
+      "store": "Shopee",
+      "shopName": "Select Life",
+      "rating": 5.0,
+      "sales": 163,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/2BHfXbfoMe"
     },
     {
       "id": "1245807039-42350375943",
@@ -70,7 +126,7 @@
       "sales": 131,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/5LEfiFJ7r3"
+      "url": "https://s.shopee.com.br/7AgLUms30E"
     },
     {
       "id": "1106688191-23693000500",
@@ -84,7 +140,7 @@
       "sales": 86,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/50bpJgsNfa"
+      "url": "https://s.shopee.com.br/AAJx4M5sl8"
     },
     {
       "id": "1391426533-23594067135",
@@ -98,7 +154,21 @@
       "sales": 46,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/1D9MTtjvw"
+      "url": "https://s.shopee.com.br/3BACjTbCCc"
+    },
+    {
+      "id": "416240122-22997030523",
+      "title": "kit 3 Bermudas Masculina short tactel elastano masculino com logo refletivo",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820l4-mt5ycguqd8ud8c",
+      "price": 69.1,
+      "priceMax": 69.1,
+      "store": "Shopee",
+      "shopName": "mundo_on",
+      "rating": 4.8,
+      "sales": 1482,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/2Lb5jufB1j"
     },
     {
       "id": "1242226486-23498464792",
@@ -112,7 +182,7 @@
       "sales": 88,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/7pw0gq9bmM"
+      "url": "https://s.shopee.com.br/50bquo0IOd"
     },
     {
       "id": "1391426533-20297976281",
@@ -126,21 +196,21 @@
       "sales": 122,
       "discountRate": 0,
       "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/1BP6kcpIZ9"
+      "url": "https://s.shopee.com.br/2gDw8Yd6DV"
     },
     {
-      "id": "1473862192-23193721751",
-      "title": "Alfazema 1 Litro Kit 5 Unidades Limpeza Espiritual e Energia Positiva",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mtjwjmjxdzwi7b",
-      "price": 69.35,
-      "priceMax": 293.2,
+      "id": "310732296-20207891460",
+      "title": "Kit Cobre Leito Dupla Face Paris Queen 08 Peças Original",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-msyiar87vbpi76",
+      "price": 109.9,
+      "priceMax": 159.9,
       "store": "Shopee",
-      "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
-      "rating": 4.9,
-      "sales": 45,
+      "shopName": "Casa Klie",
+      "rating": 4.8,
+      "sales": 985,
       "discountRate": 0,
-      "category": "limpeza casa",
-      "url": "https://s.shopee.com.br/3BAB8IhgVL"
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/3LTcvkbN01"
     },
     {
       "id": "368026611-13661424977",
@@ -154,7 +224,7 @@
       "sales": 43,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/AKdLfR05i7"
+      "url": "https://s.shopee.com.br/8AYsgcoEyW"
     },
     {
       "id": "1106688191-19299193168",
@@ -168,7 +238,21 @@
       "sales": 42,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/5AvFVzrkKd"
+      "url": "https://s.shopee.com.br/A00Ws36W67"
+    },
+    {
+      "id": "400322358-51367659090",
+      "title": "Plaquinha Decorativa MDF Mini Jesus Maria Efeito 3D Ore Confie Decoração Natal Guirlanda Enfeite Porta Natalina Pendurar",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lv-mtxcyzentcle23",
+      "price": 32.98,
+      "priceMax": 37.98,
+      "store": "Shopee",
+      "shopName": "mundo3dloja",
+      "rating": 4.8,
+      "sales": 486,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/1W1ykNiLiS"
     },
     {
       "id": "844790476-23494456198",
@@ -182,7 +266,21 @@
       "sales": 43,
       "discountRate": 0,
       "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/5frW6rHrB9"
+      "url": "https://s.shopee.com.br/7VJBtOqmKK"
+    },
+    {
+      "id": "1291547401-45961753257",
+      "title": "Banquetas Plástica MecPet Preta Lisa Reforçada Resistente Até 140kg Cozinha Balcão Imediato",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-823oy-mp3syk85nw9810",
+      "price": 28.9,
+      "priceMax": 78.9,
+      "store": "Shopee",
+      "shopName": "Mec Pet",
+      "rating": 4.9,
+      "sales": 556,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/3qPtWfZSz8"
     },
     {
       "id": "1038022049-21697992463",
@@ -196,7 +294,21 @@
       "sales": 92,
       "discountRate": 0,
       "category": "utilidades domesticas",
-      "url": "https://s.shopee.com.br/3Vn1WsqMnM"
+      "url": "https://s.shopee.com.br/Lq1MFDG0j"
+    },
+    {
+      "id": "332156311-23993629607",
+      "title": "Guarda Sol Praia Gigante 1,90m Piscina E Pesca Proteção UV Ombrelone Sombrinha Sombreiro Ajustável",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820li-ms0fyezt8ef80d",
+      "price": 64.7,
+      "priceMax": 64.7,
+      "store": "Shopee",
+      "shopName": "VC Merece Comprar",
+      "rating": 4.8,
+      "sales": 324,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/4B2jvHYCJE"
     },
     {
       "id": "1188078396-22192937943",
@@ -210,7 +322,7 @@
       "sales": 60,
       "discountRate": 0,
       "category": "decoracao casa",
-      "url": "https://s.shopee.com.br/Lpzl7wXnQ"
+      "url": "https://s.shopee.com.br/3LTcvo9M7s"
     },
     {
       "id": "1106688191-21299255347",
@@ -224,7 +336,77 @@
       "sales": 31,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/5VY5ubqTei"
+      "url": "https://s.shopee.com.br/9ph6fk79R6"
+    },
+    {
+      "id": "984259416-58201073644",
+      "title": "Boia Inflável para Bebê com Cobertura – Bote com Assento e Guarda-Sol",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhj83hliwwsm7b",
+      "price": 51.99,
+      "priceMax": 69.99,
+      "store": "Shopee",
+      "shopName": "Sol s1",
+      "rating": 4.9,
+      "sales": 617,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/2qXMKpdH0q"
+    },
+    {
+      "id": "720527191-42334074087",
+      "title": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
+      "price": 28.9,
+      "priceMax": 99.99,
+      "store": "Shopee",
+      "shopName": "Menor Preço Brasil 2",
+      "rating": 4.9,
+      "sales": 112,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/1LiYY4iz3R"
+    },
+    {
+      "id": "329783687-58203573700",
+      "title": "Garrafa Térmica Infantil 1200ml Meninas Super Poderosas Personalizado Com Nome |Alça| Canudo | inox |",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mu5xx8tm169v7a",
+      "price": 68.99,
+      "priceMax": 90.0,
+      "store": "Shopee",
+      "shopName": "Blackstore62",
+      "rating": 4.7,
+      "sales": 88,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/3Vn383ajf2"
+    },
+    {
+      "id": "674521434-56268421836",
+      "title": "Mesa De Parede Dobrável Com Suporte 90x40cm Branca Preta Ou Mel",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mtjyllntn5dte9",
+      "price": 108.99,
+      "priceMax": 116.89,
+      "store": "Shopee",
+      "shopName": "VERDAZZO COMERCIO",
+      "rating": 4.9,
+      "sales": 290,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/3BACjRc0Kw"
+    },
+    {
+      "id": "400294066-22699158066",
+      "title": "Rede De Dormir Casal Artesanal Bucho De Boi Luxo Gigante 4,5m De Algodão Reforçada Envio Imediato",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj72p4hsb9c600",
+      "price": 99.99,
+      "priceMax": 134.99,
+      "store": "Shopee",
+      "shopName": "JD TEXTIL",
+      "rating": 4.8,
+      "sales": 1351,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/2VuVwDeXgk"
     }
   ]
 }
