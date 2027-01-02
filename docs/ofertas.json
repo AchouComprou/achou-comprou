@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2027-01-02T02:56:09.466072+00:00",
+  "generatedAt": "2027-01-02T04:55:25.097838+00:00",
   "store": "Shopee",
   "offers": [
+    {
+      "id": "1106688191-23693000500",
+      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
+      "price": 24.24,
+      "priceMax": 24.24,
+      "store": "Shopee",
+      "shopName": "Peças a Jato",
+      "rating": 4.9,
+      "sales": 83,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/AAJx4M5sl8"
+    },
     {
       "id": "1391426533-23598563635",
       "title": "Formex 1L Solução Para Locais de Passagem e Frestas da Casa 1 Litro e 1 Spray Borrifador",
@@ -57,20 +71,6 @@
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/3g6TKOZIBf"
-    },
-    {
-      "id": "1106688191-23693000500",
-      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 27.0,
-      "priceMax": 27.0,
-      "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 83,
-      "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/AAJx4M5sl8"
     },
     {
       "id": "1245807039-42350375943",
@@ -132,8 +132,8 @@
       "id": "1473862192-23193721751",
       "title": "Alfazema 1 Litro Kit 5 Unidades Limpeza Espiritual e Energia Positiva",
       "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mtjwjmjxdzwi7b",
-      "price": 52.87,
-      "priceMax": 235.9,
+      "price": 69.35,
+      "priceMax": 293.2,
       "store": "Shopee",
       "shopName": "AJAGUNÃ ARTIGOS RELIGIOSOS",
       "rating": 4.9,
