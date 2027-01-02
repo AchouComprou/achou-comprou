@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:54:51.902497+00:00",
+  "generatedAt": "2027-01-02T20:45:42.847552+00:00",
   "store": "Shopee",
   "offers": [
     {
@@ -11,9 +11,9 @@
       "store": "Shopee",
       "shopName": "Ultralar Shop",
       "rating": 4.9,
-      "sales": 656,
+      "sales": 647,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9fNhnkj2MM"
     },
     {
@@ -25,10 +25,24 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.9,
-      "sales": 343,
+      "sales": 350,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/3qPtWhYeqg"
+    },
+    {
+      "id": "844790476-21259653255",
+      "title": "Porta Temperos de Parede Organizador de Cozinha com Suporte para Papel-Toalha (13)",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mnram0snjtogaa",
+      "price": 112.98,
+      "priceMax": 156.8,
+      "store": "Shopee",
+      "shopName": "Casas e Parafusos",
+      "rating": 4.8,
+      "sales": 182,
+      "discountRate": 0,
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/6L7EVFvDh1"
     },
     {
       "id": "1391426533-21599607715",
@@ -39,7 +53,7 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.8,
-      "sales": 187,
+      "sales": 181,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/2qXMKrcSsW"
@@ -53,24 +67,24 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.8,
-      "sales": 351,
+      "sales": 340,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/3g6TKOZIBf"
     },
     {
-      "id": "1106688191-23693000500",
-      "title": "Bandeja Coletora de Água do Degelo para Geladeira Brastemp Consul Recipiente de Evaporação 326021045",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-mwzx0y1yp4b924",
-      "price": 24.24,
-      "priceMax": 24.24,
+      "id": "1245807039-42350375943",
+      "title": "Gancho de Cozinha Forte, Varinha Rotativa para Pendurar, Colher de Viscose, Concha Sem Perfuração EVCM",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rfh5-m9kr6rsjxmhhc7",
+      "price": 49.83,
+      "priceMax": 81.62,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.9,
-      "sales": 83,
+      "shopName": "Loja de alta qualidade NO16",
+      "rating": 4.8,
+      "sales": 118,
       "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/AAJx4M5sl8"
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/7AgLUms30E"
     },
     {
       "id": "307020971-47856315499",
@@ -81,9 +95,9 @@
       "store": "Shopee",
       "shopName": "R.s.arranjosdecor",
       "rating": 4.9,
-      "sales": 801,
+      "sales": 763,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/5LEjp28gqG"
     },
     {
@@ -101,6 +115,20 @@
       "url": "https://s.shopee.com.br/3BACjTbCCc"
     },
     {
+      "id": "416240122-22997030523",
+      "title": "kit 3 Bermudas Masculina short tactel elastano masculino com logo refletivo",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820l4-mt5ycguqd8ud8c",
+      "price": 69.1,
+      "priceMax": 69.1,
+      "store": "Shopee",
+      "shopName": "mundo_on",
+      "rating": 4.8,
+      "sales": 1456,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/60UQTVR61a"
+    },
+    {
       "id": "1242226486-23498464792",
       "title": "Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna",
       "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mvz32jhg658gea",
@@ -111,7 +139,7 @@
       "rating": 4.8,
       "sales": 88,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizador cozinha",
       "url": "https://s.shopee.com.br/50bquo0IOd"
     },
     {
@@ -123,24 +151,24 @@
       "store": "Shopee",
       "shopName": "Formex ",
       "rating": 4.9,
-      "sales": 123,
+      "sales": 118,
       "discountRate": 0,
       "category": "limpeza casa",
       "url": "https://s.shopee.com.br/2gDw8Yd6DV"
     },
     {
-      "id": "996579703-58220674068",
-      "title": "Caderno Universitário | Laços | Coquete | Capa Dura & Espiral 1,10,15 e 20 Matérias",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mue4cilw1udec4",
-      "price": 35.0,
-      "priceMax": 75.0,
+      "id": "310732296-20207891460",
+      "title": "Kit Cobre Leito Dupla Face Paris Queen 08 Peças Original",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-msyiar87vbpi76",
+      "price": 109.9,
+      "priceMax": 159.9,
       "store": "Shopee",
-      "shopName": "STUDIO ELEGANCE PAPELARIA",
-      "rating": 4.7,
-      "sales": 328,
+      "shopName": "Casa Klie",
+      "rating": 4.8,
+      "sales": 933,
       "discountRate": 0,
-      "category": "organizador banheiro",
-      "url": "https://s.shopee.com.br/AKdPmDpehC"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/BWdWneRXP"
     },
     {
       "id": "1473862192-23193721751",
@@ -157,18 +185,18 @@
       "url": "https://s.shopee.com.br/7VJBtRKhPF"
     },
     {
-      "id": "1106688191-19299193168",
-      "title": "Kit 5 Botões Manípulo Fogão Cooktop Fischer 5 Bocas Original 7864",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258i-mw93w9jnf7red0",
-      "price": 38.99,
-      "priceMax": 38.99,
+      "id": "368026611-13661424977",
+      "title": "Porta Latão com 4 Compartimentos Ideal para Organizar Bebidas e Armazenamento na Cozinha",
+      "image": "https://cf.shopee.com.br/file/br-11134201-23030-4o6g7r1o6vov08",
+      "price": 32.99,
+      "priceMax": 32.99,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
+      "shopName": "Bazar Dona Dirce",
       "rating": 4.9,
       "sales": 42,
       "discountRate": 0,
-      "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/A00Ws36W67"
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/8AYsgcoEyW"
     },
     {
       "id": "400322358-51367659090",
@@ -179,24 +207,24 @@
       "store": "Shopee",
       "shopName": "mundo3dloja",
       "rating": 4.8,
-      "sales": 469,
+      "sales": 455,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/3Vn4Ijot0f"
     },
     {
-      "id": "1821431551-58213233379",
-      "title": "Caneca Xícara Personalizada Copo GTA 325ml | | Gamer | Presente para Fãs de Grand Theft Auto",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63",
-      "price": 29.99,
-      "priceMax": 55.9,
+      "id": "844790476-23494456198",
+      "title": "Prateleira de Parede Industrial com Grade 20x60cm – Organizadora Decorativa para Cozinha e Lavanderia- 102",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfv3eojzuo0006",
+      "price": 90.16,
+      "priceMax": 331.24,
       "store": "Shopee",
-      "shopName": "fortizcreative",
-      "rating": 4.9,
-      "sales": 229,
+      "shopName": "Casas e Parafusos",
+      "rating": 4.8,
+      "sales": 42,
       "discountRate": 0,
-      "category": "organizador banheiro",
-      "url": "https://s.shopee.com.br/5VYA1L83VJ"
+      "category": "organizador cozinha",
+      "url": "https://s.shopee.com.br/7VJBtOqmKK"
     },
     {
       "id": "400322358-46219244453",
@@ -207,10 +235,38 @@
       "store": "Shopee",
       "shopName": "mundo3dloja",
       "rating": 4.8,
-      "sales": 407,
+      "sales": 374,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/90810WlZiA"
+    },
+    {
+      "id": "1821431551-58213233379",
+      "title": "Caneca Xícara Personalizada Copo GTA 325ml | | Gamer | Presente para Fãs de Grand Theft Auto",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63",
+      "price": 29.99,
+      "priceMax": 55.9,
+      "store": "Shopee",
+      "shopName": "fortizcreative",
+      "rating": 4.9,
+      "sales": 213,
+      "discountRate": 0,
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/5VYA1L83VJ"
+    },
+    {
+      "id": "1291547401-45961753257",
+      "title": "Banquetas Plástica MecPet Preta Lisa Reforçada Resistente Até 140kg Cozinha Balcão Imediato",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-823oy-mp3syk85nw9810",
+      "price": 28.9,
+      "priceMax": 78.9,
+      "store": "Shopee",
+      "shopName": "Mec Pet",
+      "rating": 4.9,
+      "sales": 509,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/3qPtWfZSz8"
     },
     {
       "id": "327301190-43604438505",
@@ -221,9 +277,9 @@
       "store": "Shopee",
       "shopName": "Flin's",
       "rating": 5.0,
-      "sales": 63,
+      "sales": 59,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/60UQcG69US"
     },
     {
@@ -235,7 +291,7 @@
       "store": "Shopee",
       "shopName": "DISTRIBUIDORA_UD",
       "rating": 4.9,
-      "sales": 86,
+      "sales": 88,
       "discountRate": 0,
       "category": "utilidades domesticas",
       "url": "https://s.shopee.com.br/Lq1MFDG0j"
@@ -249,52 +305,66 @@
       "store": "Shopee",
       "shopName": "LunaaStore.",
       "rating": 4.9,
-      "sales": 123,
+      "sales": 118,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9KkrP8kJ2G"
     },
     {
-      "id": "1188078396-22192937943",
-      "title": "Quadro Decorativo Placas Lana Del Rey Quadro Discografia Album em MDF 30x20cm Full HD",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltb078vqc1cwca",
-      "price": 15.99,
-      "priceMax": 18.99,
+      "id": "1551887964-58268863717",
+      "title": "Blusinha Virginia Bata Tule Alcinha Camadas Com Bojo E Fivela Amarração Nas Costas Moda Feminina Verão",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mth5gep6hclc04",
+      "price": 44.55,
+      "priceMax": 59.94,
       "store": "Shopee",
-      "shopName": "Fernandes_Arts",
-      "rating": 4.8,
-      "sales": 63,
+      "shopName": "MilaEcom",
+      "rating": 4.7,
+      "sales": 1974,
       "discountRate": 0,
-      "category": "decoracao casa",
-      "url": "https://s.shopee.com.br/3LTcvo9M7s"
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/5qB0Px6mpP"
     },
     {
       "id": "1925457620-58268511234",
       "title": "Kit 3 Mochila Escolar Feminina  Peças com Bolsa Térmica e Estojo, Grande Capacidade para Escola, Estudos e Passeios",
       "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mvv53oqfgdmqda",
-      "price": 124.99,
+      "price": 119.99,
       "priceMax": 219.99,
       "store": "Shopee",
       "shopName": "LAREVIA",
       "rating": 4.9,
-      "sales": 769,
+      "sales": 770,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/7AgO0P1i7n"
     },
     {
-      "id": "1106688191-21299255347",
-      "title": "Puxador (com acabamento) Porta Geladeira Brastemp brm33 brm37 brm43 brg43 brd36 326044092",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-82591-mwzxrpmznaipa9",
-      "price": 48.98,
-      "priceMax": 48.98,
+      "id": "310732296-22191800367",
+      "title": "Kit Cama Completa Queen Paris Dupla Face com Almofadas + Jogo de Lençol 11 peças",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mt6znbthd2pwe9",
+      "price": 179.9,
+      "priceMax": 191.0,
       "store": "Shopee",
-      "shopName": "Peças a Jato",
-      "rating": 4.7,
-      "sales": 30,
+      "shopName": "Casa Klie",
+      "rating": 4.8,
+      "sales": 359,
       "discountRate": 0,
       "category": "utensilios cozinha",
-      "url": "https://s.shopee.com.br/9ph6fk79R6"
+      "url": "https://s.shopee.com.br/1W217FZMpn"
+    },
+    {
+      "id": "996579703-58220674068",
+      "title": "Caderno Universitário | Laços | Coquete | Capa Dura & Espiral 1,10,15 e 20 Matérias",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mue4cilw1udec4",
+      "price": 35.0,
+      "priceMax": 75.0,
+      "store": "Shopee",
+      "shopName": "STUDIO ELEGANCE PAPELARIA",
+      "rating": 4.7,
+      "sales": 328,
+      "discountRate": 0,
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/AKdPmDpehC"
     },
     {
       "id": "824236063-58219283002",
@@ -305,9 +375,9 @@
       "store": "Shopee",
       "shopName": "M U Decor ",
       "rating": 4.9,
-      "sales": 326,
+      "sales": 304,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/8VBlaoxVlh"
     },
     {
@@ -319,24 +389,24 @@
       "store": "Shopee",
       "shopName": "Blackstore62",
       "rating": 4.7,
-      "sales": 237,
+      "sales": 231,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/8KsLOVy96e"
     },
     {
-      "id": "809334882-22194354667",
-      "title": "Conjunto Infantil Juvenil Alfaiataria Colete e Calça Pantalona Elegante Casual",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdpaz4zb6kltae",
-      "price": 69.99,
-      "priceMax": 69.99,
+      "id": "594212330-23093479902",
+      "title": "Espelho Orgânico Virgínia 68x82 Lançamento Borda em Madeira MDF Freijó com Suporte Pinterest 2025",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mtnswfs7c9vk93",
+      "price": 145.9,
+      "priceMax": 309.9,
       "store": "Shopee",
-      "shopName": "𝐁𝐫𝐚𝐢𝐥𝐢𝐧 𝐌𝐨𝐝𝐚𝐬",
-      "rating": 4.9,
-      "sales": 53,
+      "shopName": "Lojas 3B Móveis",
+      "rating": 4.8,
+      "sales": 119,
       "discountRate": 0,
-      "category": "organizador banheiro",
-      "url": "https://s.shopee.com.br/7fcebJzo6w"
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/4Vfcx9eNSt"
     },
     {
       "id": "1889143115-22195190192",
@@ -347,24 +417,24 @@
       "store": "Shopee",
       "shopName": "Suaveste2026",
       "rating": 4.9,
-      "sales": 1838,
+      "sales": 1848,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/80FUztzPmc"
     },
     {
-      "id": "507723478-58150348838",
-      "title": "Mochila Infantil Bordada Personalizada Com Nome De Veludo Para Meninos E Meninas Fofa De Urso Escola Viagens",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8257v-mgeqhxxyjw9b41",
-      "price": 67.99,
-      "priceMax": 67.99,
+      "id": "809334882-22194354667",
+      "title": "Conjunto Infantil Juvenil Alfaiataria Colete e Calça Pantalona Elegante Casual",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdpaz4zb6kltae",
+      "price": 69.99,
+      "priceMax": 69.99,
       "store": "Shopee",
-      "shopName": "gifts.br",
+      "shopName": "𝐁𝐫𝐚𝐢𝐥𝐢𝐧 𝐌𝐨𝐝𝐚𝐬",
       "rating": 4.9,
-      "sales": 112,
+      "sales": 47,
       "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/7VJEOz1JnT"
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/7fcebJzo6w"
     },
     {
       "id": "1925457620-58218510336",
@@ -377,22 +447,8 @@
       "rating": 4.9,
       "sales": 111,
       "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/8AYvCCymRf"
-    },
-    {
-      "id": "1551887964-58268863717",
-      "title": "Blusinha Virginia Bata Tule Alcinha Camadas Com Bojo E Fivela Amarração Nas Costas Moda Feminina Verão",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mth5gep6hclc04",
-      "price": 44.55,
-      "priceMax": 59.94,
-      "store": "Shopee",
-      "shopName": "MilaEcom",
-      "rating": 4.7,
-      "sales": 2048,
-      "discountRate": 0,
       "category": "organizador banheiro",
-      "url": "https://s.shopee.com.br/5qB0Px6mpP"
+      "url": "https://s.shopee.com.br/8AYvCCymRf"
     },
     {
       "id": "1201451850-42356821250",
@@ -403,24 +459,10 @@
       "store": "Shopee",
       "shopName": "Infantil.br",
       "rating": 4.9,
-      "sales": 176,
+      "sales": 169,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/AUwpyWp1MF"
-    },
-    {
-      "id": "720527191-42334074087",
-      "title": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
-      "price": 28.9,
-      "priceMax": 99.99,
-      "store": "Shopee",
-      "shopName": "Menor Preço Brasil 2",
-      "rating": 4.9,
-      "sales": 108,
-      "discountRate": 0,
-      "category": "organizador cozinha",
-      "url": "https://s.shopee.com.br/8fVAbumqO4"
     },
     {
       "id": "1446037237-58202881773",
@@ -431,24 +473,24 @@
       "store": "Shopee",
       "shopName": "Gente Miúda Moda Kids",
       "rating": 4.7,
-      "sales": 42,
+      "sales": 41,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/5qAzEhxd8l"
     },
     {
-      "id": "1435987456-21797992891",
-      "title": "Kit mochila de carrinho YEPP",
-      "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mwaaqwbgy9dub2",
-      "price": 149.0,
-      "priceMax": 359.0,
+      "id": "720527191-42334074087",
+      "title": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
+      "price": 28.9,
+      "priceMax": 99.99,
       "store": "Shopee",
-      "shopName": "SASSA LOJA",
-      "rating": 4.8,
-      "sales": 36,
+      "shopName": "Menor Preço Brasil 2",
+      "rating": 4.9,
+      "sales": 98,
       "discountRate": 0,
       "category": "organizador banheiro",
-      "url": "https://s.shopee.com.br/5fraDe7QAM"
+      "url": "https://s.shopee.com.br/8fVAbumqO4"
     },
     {
       "id": "846940615-22899704249",
@@ -459,10 +501,24 @@
       "store": "Shopee",
       "shopName": "modas TK2",
       "rating": 4.9,
-      "sales": 1499,
+      "sales": 1480,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/6fk7PU3c8e"
+    },
+    {
+      "id": "1435987456-21797992891",
+      "title": "Kit mochila de carrinho YEPP",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mwaaqwbgy9dub2",
+      "price": 149.0,
+      "priceMax": 359.0,
+      "store": "Shopee",
+      "shopName": "SASSA LOJA",
+      "rating": 4.8,
+      "sales": 35,
+      "discountRate": 0,
+      "category": "organizacao closet",
+      "url": "https://s.shopee.com.br/5fraDe7QAM"
     },
     {
       "id": "329783687-58203573700",
@@ -473,10 +529,24 @@
       "store": "Shopee",
       "shopName": "Blackstore62",
       "rating": 4.7,
-      "sales": 88,
+      "sales": 85,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/6AnqoZ5W9V"
+    },
+    {
+      "id": "325482002-58269049901",
+      "title": "Top Cropped Academia, Kit C/ 2 ou 1 peça, Sem Costura Em Poliamida Importado com bojo zíper frontal e cruzado nas costas",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mw64o0qy5l3491",
+      "price": 27.99,
+      "priceMax": 49.9,
+      "store": "Shopee",
+      "shopName": "VIG STORE",
+      "rating": 4.8,
+      "sales": 2915,
+      "discountRate": 0,
+      "category": "utensilios cozinha",
+      "url": "https://s.shopee.com.br/4fz39Sdk7w"
     },
     {
       "id": "674521434-56268421836",
@@ -487,9 +557,9 @@
       "store": "Shopee",
       "shopName": "VERDAZZO COMERCIO",
       "rating": 4.9,
-      "sales": 279,
+      "sales": 269,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9ARSO2uyPt"
     },
     {
@@ -501,10 +571,24 @@
       "store": "Shopee",
       "shopName": "JM Confeccões",
       "rating": 4.8,
-      "sales": 555,
+      "sales": 535,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/8pobzQwF5r"
+    },
+    {
+      "id": "507723478-58150348838",
+      "title": "Mochila Infantil Bordada Personalizada Com Nome De Veludo Para Meninos E Meninas Fofa De Urso Escola Viagens",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8257v-mgeqhxxyjw9b41",
+      "price": 67.99,
+      "priceMax": 67.99,
+      "store": "Shopee",
+      "shopName": "gifts.br",
+      "rating": 4.9,
+      "sales": 108,
+      "discountRate": 0,
+      "category": "organizador banheiro",
+      "url": "https://s.shopee.com.br/7VJEOz1JnT"
     },
     {
       "id": "983645094-28716027955",
@@ -515,9 +599,9 @@
       "store": "Shopee",
       "shopName": "Crianças sortudas.br",
       "rating": 5.0,
-      "sales": 68,
+      "sales": 62,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/8fVBn7wsQo"
     },
     {
@@ -529,9 +613,9 @@
       "store": "Shopee",
       "shopName": "H.S.DECOR",
       "rating": 4.9,
-      "sales": 112,
+      "sales": 103,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9fNhdzuAjS"
     },
     {
@@ -545,7 +629,7 @@
       "rating": 4.9,
       "sales": 31,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/9fNiyxt4P2"
     },
     {
@@ -557,9 +641,9 @@
       "store": "Shopee",
       "shopName": "LAREVIA",
       "rating": 4.9,
-      "sales": 122,
+      "sales": 120,
       "discountRate": 0,
-      "category": "organizador cozinha",
+      "category": "organizador banheiro",
       "url": "https://s.shopee.com.br/8poaoDmD37"
     },
     {
@@ -571,9 +655,9 @@
       "store": "Shopee",
       "shopName": "Enchendo bem",
       "rating": 4.9,
-      "sales": 37,
+      "sales": 35,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/6VQhDB4FTb"
     },
     {
@@ -585,9 +669,9 @@
       "store": "Shopee",
       "shopName": "BellaBag🎒",
       "rating": 4.9,
-      "sales": 70,
+      "sales": 69,
       "discountRate": 0,
-      "category": "organizador banheiro",
+      "category": "organizacao closet",
       "url": "https://s.shopee.com.br/1Liamby7jY"
     }
   ]
